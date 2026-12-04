@@ -4,11 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#6d28d9">
-<title>LTM-LearnThroughMovies</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="LTM">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c3aed'/%3E%3Cstop offset='1' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Ctext x='256' y='330' font-size='240' text-anchor='middle'%3E%F0%9F%8E%AC%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c3aed'/%3E%3Cstop offset='1' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Ctext x='256' y='330' font-size='240' text-anchor='middle'%3E%F0%9F%8E%AC%3C/text%3E%3C/svg%3E">
+<link rel="manifest" id="pwa-manifest" href="data:application/manifest+json,%7B%22name%22%3A%22LearnThroughMovies%22%2C%22short_name%22%3A%22LTM%22%2C%22description%22%3A%22Turn%20your%20notes%20into%20an%20animated%20video%20lesson%22%2C%22start_url%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23f6f3ff%22%2C%22theme_color%22%3A%22%236d28d9%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520512%2520512'%253E%253Cdefs%253E%253ClinearGradient%2520id%3D'g'%2520x1%3D'0'%2520y1%3D'0'%2520x2%3D'1'%2520y2%3D'1'%253E%253Cstop%2520offset%3D'0'%2520stop-color%3D'%25237c3aed'%2F%253E%253Cstop%2520offset%3D'1'%2520stop-color%3D'%2523ec4899'%2F%253E%253C%2FlinearGradient%253E%253C%2Fdefs%253E%253Crect%2520width%3D'512'%2520height%3D'512'%2520rx%3D'112'%2520fill%3D'url(%2523g)'%2F%253E%253Ctext%2520x%3D'256'%2520y%3D'330'%2520font-size%3D'240'%2520text-anchor%3D'middle'%253E%25F0%259F%258E%25AC%253C%2Ftext%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D">
+<title>LTM · LearnThroughMovies</title>
 <style>
-:root{--bg:#f6f3ff;--card:rgba(255,255,255,.82);--ink:#1e1b2e;--mut:#6b6785;--acc:#7c3aed;--acc2:#ede7ff;--g1:#7c3aed;--g2:#ec4899;--ok:#15803d;--bad:#b91c1c;--line:#e2dcf5;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12101c;--card:rgba(34,30,52,.85);--ink:#f1eefb;--mut:#a19cc0;--acc:#a78bfa;--acc2:#2b2447;--ok:#4ade80;--bad:#f87171;--line:#3a3358;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#12101c;--card:rgba(34,30,52,.85);--ink:#f1eefb;--mut:#a19cc0;--acc:#a78bfa;--acc2:#2b2447;--ok:#4ade80;--bad:#f87171;--line:#3a3358;color-scheme:dark}
+:root{--bg:#f6f3ff;--card:rgba(255,255,255,.85);--ink:#1e1b2e;--mut:#6b6785;--acc:#7c3aed;--acc2:#ede7ff;--g1:#7c3aed;--g2:#ec4899;--ok:#15803d;--bad:#b91c1c;--line:#e2dcf5;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12101c;--card:rgba(34,30,52,.88);--ink:#f1eefb;--mut:#a19cc0;--acc:#a78bfa;--acc2:#2b2447;--ok:#4ade80;--bad:#f87171;--line:#3a3358;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12101c;--card:rgba(34,30,52,.88);--ink:#f1eefb;--mut:#a19cc0;--acc:#a78bfa;--acc2:#2b2447;--ok:#4ade80;--bad:#f87171;--line:#3a3358;color-scheme:dark}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
 body{margin:0;color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);min-height:100vh;position:relative;overflow-x:hidden}
@@ -17,29 +23,31 @@ body:before{background:var(--g1);top:-100px;left:-100px}
 body:after{background:var(--g2);bottom:-100px;right:-100px;animation-delay:-7s}
 @keyframes float{50%{transform:translate(40px,30px) scale(1.15)}}
 main{max-width:760px;margin:0 auto;padding:16px}
-.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
-.logo{font-weight:800;letter-spacing:-.02em;font-size:1.05rem}
-.hero{text-align:center;padding:18px 0 10px}
-.hero .em{font-size:3rem;animation:bob 3s ease-in-out infinite;display:inline-block}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:-.02em;font-size:1.05rem;cursor:pointer}
+.hero{text-align:center;padding:14px 0 8px}
+.hero .em{font-size:2.8rem;animation:bob 3s ease-in-out infinite;display:inline-block}
 @keyframes bob{50%{transform:translateY(-8px)}}
-h1{font-size:1.9rem;line-height:1.15;margin:6px 0;background:linear-gradient(90deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:-.02em}
-p.sub{color:var(--mut);margin:0 0 14px}
+h1{font-size:1.85rem;line-height:1.15;margin:6px 0;background:linear-gradient(90deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:-.02em}
+p.sub{color:var(--mut);margin:0 0 12px}
 .card{background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:22px;padding:16px;margin-bottom:12px;box-shadow:0 10px 30px -14px rgba(124,58,237,.35)}
-textarea{width:100%;min-height:150px;border:1px solid var(--line);border-radius:14px;padding:12px;background:transparent;color:var(--ink);font:inherit;resize:vertical}
-textarea:focus{outline:2px solid var(--acc)}
-button,.btn{font:inherit;border:0;border-radius:14px;padding:12px 18px;background:linear-gradient(90deg,var(--g1),var(--g2));color:#fff;cursor:pointer;font-weight:700;transition:transform .15s,opacity .15s}
+textarea,input[type="text"],input[type="password"]{width:100%;border:1px solid var(--line);border-radius:14px;padding:12px;background:transparent;color:var(--ink);font:inherit}
+textarea{min-height:140px;resize:vertical}
+textarea:focus,input:focus{outline:2px solid var(--acc)}
+button,.btn{font:inherit;border:0;border-radius:14px;padding:10px 15px;background:linear-gradient(90deg,var(--g1),var(--g2));color:#fff;cursor:pointer;font-weight:700;transition:transform .15s,opacity .15s}
 button:active,.btn:active{transform:scale(.96)}
 button.ghost,.btn.ghost{background:var(--acc2);color:var(--acc)}
+button.sm{padding:7px 11px;font-size:.85rem;border-radius:11px}
 button:disabled{opacity:.45;cursor:not-allowed}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.lbl{font-weight:700;font-size:.85rem;color:var(--mut);margin:14px 0 6px}
+.lbl{font-weight:700;font-size:.82rem;color:var(--mut);margin:14px 0 6px;letter-spacing:.03em;text-transform:uppercase}
 .chip{padding:8px 14px;border-radius:999px;background:var(--acc2);color:var(--acc);font-weight:700;border:2px solid transparent}
 .chip.sel{background:linear-gradient(90deg,var(--g1),var(--g2));color:#fff}
 .vh{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;pointer-events:none}
-#err{color:var(--bad);margin-top:8px}
+#err{color:var(--bad);margin-top:8px;font-weight:600}
 .hide{display:none!important}
 .dots{display:flex;gap:5px;margin-bottom:12px}
-.dots i{flex:1;height:6px;border-radius:6px;background:var(--line);transition:background .4s}
+.dots i{flex:1;height:6px;border-radius:6px;background:var(--line);transition:background .4s;cursor:pointer}
 .dots i.d{background:var(--acc)}.dots i.c{background:linear-gradient(90deg,var(--g1),var(--g2))}
 .stage{text-align:center;padding:22px 16px}
 .stage .ico{font-size:3.2rem;display:block;animation:bob 3s ease-in-out infinite}
@@ -51,7 +59,9 @@ button:disabled{opacity:.45;cursor:not-allowed}
 ul.pts{list-style:none;padding:0;margin:0 0 14px;text-align:left}
 ul.pts li{padding:10px 12px 10px 38px;margin-bottom:6px;position:relative;background:var(--acc2);border-radius:12px;opacity:0;transform:translateX(-14px);transition:all .5s}
 ul.pts li:before{content:"✦";position:absolute;left:12px;color:var(--acc)}
-.cap{background:var(--acc2);border-radius:14px;padding:12px;color:var(--mut);font-style:italic;text-align:left}
+.cap{background:var(--acc2);border-radius:14px;padding:12px;color:var(--mut);font-style:italic;text-align:left;line-height:1.65}
+.cap span.kw{transition:color .12s,background .12s;border-radius:5px;padding:0 2px}
+.cap span.kw.hi{background:var(--acc);color:#fff;font-style:normal;font-weight:700}
 .wave{display:none;gap:4px;justify-content:center;height:34px;align-items:center;margin:8px 0}
 .wave i{width:5px;height:8px;border-radius:4px;background:linear-gradient(var(--g1),var(--g2))}
 .speaking .wave{display:flex}
@@ -63,36 +73,50 @@ ul.pts li:before{content:"✦";position:absolute;left:12px;color:var(--acc)}
 .opt{display:block;width:100%;text-align:left;margin:6px 0;background:transparent;color:var(--ink);border:2px solid var(--line)}
 .opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,transparent)}
 .opt.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 15%,transparent)}
-.ctrl{position:sticky;bottom:0;padding:10px 0;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;background:linear-gradient(transparent,var(--bg) 25%)}
+.ctrl{position:sticky;bottom:0;padding:10px 0;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;background:linear-gradient(transparent,var(--bg) 25%);z-index:5}
 .seg{display:flex;background:var(--acc2);border-radius:14px;padding:4px;gap:4px;margin-bottom:12px}
-.seg button{flex:1;background:transparent;color:var(--acc);padding:10px}
+.seg button{flex:1;background:transparent;color:var(--acc);padding:9px;font-size:.9rem}
 .seg button.sel{background:linear-gradient(90deg,var(--g1),var(--g2));color:#fff}
 .big{font-size:3rem;font-weight:800;text-align:center;margin:8px 0}
-dialog{border:1px solid var(--line);border-radius:22px;background:var(--bg);color:var(--ink);max-width:420px;width:calc(100% - 32px);padding:20px}
-dialog::backdrop{background:rgba(0,0,0,.5)}
+.lib-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px;border:1px solid var(--line);border-radius:14px;margin-bottom:8px;background:var(--acc2)}
+.lib-meta{min-width:0;flex:1}
+.lib-title{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lib-sub{font-size:.8rem;color:var(--mut)}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:.75rem;font-weight:700;background:var(--acc2);color:var(--acc);margin-left:6px}
+dialog{border:1px solid var(--line);border-radius:22px;background:var(--bg);color:var(--ink);max-width:460px;width:calc(100% - 32px);padding:20px}
+dialog::backdrop{background:rgba(0,0,0,.55)}
 dialog h3{margin-top:0}
 dialog li{margin-bottom:8px}
 </style>
 </head>
 <body>
 <main>
-<div class="top"><div class="logo">🎬 LTM · LearnThroughMovies</div><button type="button" class="ghost" id="inst" data-t="inst">📲 Install app</button></div>
+<div class="top">
+  <div class="logo" id="homeBtn">🎬 LTM · LearnThroughMovies</div>
+  <div class="row">
+    <button type="button" class="ghost sm" id="libBtn" data-t="lib">📚 Library</button>
+    <button type="button" class="ghost sm" id="setBtn" data-t="ai">🔑 AI Key</button>
+    <button type="button" class="ghost sm" id="inst" data-t="inst">📲 Install</button>
+  </div>
+</div>
 
 <section id="setup">
-  <div class="hero"><span class="em">📚</span><h1 data-t="h1">Turn your notes into a video lesson</h1><p class="sub" data-t="hsub">Animated slides, a voice that reads to you, and quiz checkpoints.</p></div>
+  <div class="hero"><span class="em">📚</span><h1 data-t="h1">Turn your notes into a video lesson</h1><p class="sub" data-t="hsub">Animated slides, karaoke voice narration, and quiz checkpoints.</p></div>
   <div class="card">
     <textarea id="notes" placeholder="Paste your notes here, or use the mic or upload…"></textarea>
     <div class="row" style="margin-top:10px">
-      <button type="button" class="ghost" id="upb" data-t="up">📎 Upload notes</button>
-      <input id="file" class="vh" type="file" accept=".txt,.md,.pdf,.docx,image/*" multiple tabindex="-1">
-      <button type="button" class="ghost hide" id="mic" data-t="mic">🎤 Dictate</button>
-      <button type="button" class="ghost hide" id="clrfiles">✕</button>
+      <button type="button" class="ghost sm" id="upb" data-t="up">📎 Upload notes</button>
+      <input id="file" class="vh" type="file" accept=".txt,.md,.pdf,.docx,.json,image/*" multiple tabindex="-1">
+      <button type="button" class="ghost sm" id="jsonBtn" data-t="imp">📋 Paste AI JSON</button>
+      <button type="button" class="ghost sm hide" id="mic" data-t="mic">🎤 Dictate</button>
+      <button type="button" class="ghost sm hide" id="clrfiles">✕</button>
     </div>
     <div id="files" class="sub" style="margin:8px 0 0"></div>
-    <div class="lbl" data-t="langl">LANGUAGE</div><div class="row" id="langs"></div>
-    <div class="lbl" data-t="nslides">NUMBER OF SLIDES</div>
-    <div class="row" id="counts"></div>
+    <div class="lbl" data-t="langl">TEXT LANGUAGE</div><div class="row" id="langs"></div>
+    <div class="lbl" data-t="audiol">VOICE NARRATION LANGUAGE</div><div class="row" id="alangs"></div>
+    <div class="lbl" data-t="nslides">NUMBER OF SLIDES</div><div class="row" id="counts"></div>
     <button type="button" id="go" style="width:100%;margin-top:16px;font-size:1.05rem" data-t="go">✨ Create explainer</button>
+    <div id="aiStatus" class="sub" style="margin-top:8px;font-size:.82rem;text-align:center"></div>
     <div id="err"></div>
   </div>
 </section>
@@ -100,7 +124,11 @@ dialog li{margin-bottom:8px}
 <section id="loading" class="hide card stage"><span class="ico">🪄</span><h2 id="ltxt" data-t="load">Reading your notes…</h2><p class="sub">Building your slides. This usually takes under a minute.</p></section>
 
 <section id="player" class="hide">
-  <div class="seg"><button type="button" id="mWatch" class="sel" data-t="watch">🎬 Watch</button><button type="button" id="mListen" data-t="listen">🎧 Listen</button></div>
+  <div class="seg">
+    <button type="button" id="mWatch" class="sel" data-t="watch">🎬 Watch</button>
+    <button type="button" id="mMovie" data-t="movie">🍿 Movie (No Stops)</button>
+    <button type="button" id="mListen" data-t="listen">🎧 Listen</button>
+  </div>
   <div class="dots" id="dots"></div>
   <div class="card stage" id="stage">
     <div class="sub" id="count"></div>
@@ -109,7 +137,8 @@ dialog li{margin-bottom:8px}
     <div class="wave"><i></i><i></i><i></i><i></i><i></i></div>
     <div class="flow" id="flow"></div>
     <ul class="pts" id="pts"></ul>
-    <div class="cap" id="cap"></div><div class="sub" id="vn" style="margin:8px 0 0"></div>
+    <div class="cap" id="cap"></div>
+    <div class="sub" id="vn" style="margin:8px 0 0"></div>
   </div>
   <div class="card hide" id="quiz"><b id="qq"></b><div id="qo"></div><p id="qw" class="sub"></p></div>
   <div class="ctrl">
@@ -119,77 +148,153 @@ dialog li{margin-bottom:8px}
     <button type="button" class="ghost" id="speed">1×</button>
     <button type="button" class="ghost" id="mute">🔊</button>
   </div>
-  <div class="row" style="justify-content:center"><button type="button" class="ghost offbtn" data-t="off">⬇️ Save for offline</button></div>
+  <div class="row" style="justify-content:center;margin-top:6px">
+    <button type="button" class="ghost sm" id="saveLibBtn" data-t="savelib">💾 Save to Library</button>
+    <button type="button" class="ghost sm offbtn" data-t="off">⬇️ Save HTML</button>
+  </div>
   <p class="sub offmsg" style="text-align:center;margin-top:8px"></p>
 </section>
 
 <section id="end" class="hide card">
   <div class="big" id="score"></div>
   <p class="sub" style="text-align:center" id="sc2"></p>
-  <div class="row" style="justify-content:center"><button type="button" id="replay" data-t="again">↺ Watch again</button><button type="button" class="ghost" id="newn" data-t="newn">New notes</button><button type="button" class="ghost offbtn" data-t="off">⬇️ Save for offline</button></div>
+  <div id="finalQuizBox"></div>
+  <div class="row" style="justify-content:center;margin-top:12px">
+    <button type="button" id="replay" data-t="again">↺ Watch again</button>
+    <button type="button" class="ghost hide" id="reviewMissed" data-t="revmiss">🎯 Review Missed</button>
+    <button type="button" class="ghost" id="expNotes" data-t="expn">📄 Study Notes</button>
+    <button type="button" class="ghost" id="expCsv" data-t="expc">🗂️ Flashcards CSV</button>
+    <button type="button" class="ghost" id="newn" data-t="newn">New notes</button>
+  </div>
   <p class="sub offmsg" style="text-align:center;margin-top:10px"></p>
 </section>
 </main>
 
+<!-- Install Dialog -->
 <dialog id="dlg">
   <h3>📲 Install on your phone</h3>
   <ol>
     <li><b>iPhone (Safari):</b> tap Share, then <b>Add to Home Screen</b>.</li>
     <li><b>Android (Chrome):</b> tap ⋮ menu, then <b>Install app</b> or <b>Add to Home screen</b>.</li>
   </ol>
-  <p class="sub">First open this page in your phone’s browser. Creating new explainers needs an internet connection and Claude.</p>
   <div class="row"><button type="button" id="copy">Copy page link</button><button type="button" class="ghost" id="close">Close</button></div>
 </dialog>
 
+<!-- AI Settings Dialog -->
+<dialog id="aiDlg">
+  <h3>🔑 Gemini AI Settings</h3>
+  <p class="sub">Add a free Gemini API key (stored only in your browser) to generate rich AI scripts, flowcharts, and quizzes directly on GitHub Pages.</p>
+  <input type="password" id="apiKeyInput" placeholder="Paste Gemini API key (AIza...)" style="margin-bottom:10px">
+  <div class="row">
+    <button type="button" id="saveKey">Save Key</button>
+    <button type="button" class="ghost" id="clearKey">Remove Key</button>
+    <button type="button" class="ghost" id="closeAi">Close</button>
+  </div>
+  <p id="keyMsg" class="sub" style="margin-top:8px"></p>
+</dialog>
+
+<!-- Saved Library Dialog -->
+<dialog id="libDlg">
+  <h3>📚 Saved Lessons Library</h3>
+  <div id="libList" style="max-height:55vh;overflow-y:auto;margin-bottom:12px"></div>
+  <div class="row"><button type="button" class="ghost" id="closeLib">Close</button></div>
+</dialog>
+
+<!-- Paste JSON Dialog -->
+<dialog id="jsonDlg">
+  <h3>📋 Import AI Lesson JSON</h3>
+  <p class="sub">Copy the prompt below into any AI chat, then paste the JSON reply back here.</p>
+  <div class="row" style="margin-bottom:8px">
+    <button type="button" class="ghost sm" id="copyPromptBtn">📑 Copy AI Prompt</button>
+  </div>
+  <textarea id="jsonInput" placeholder='Paste {"title": "...", "scenes": [...]} here...' style="min-height:110px;margin-bottom:10px"></textarea>
+  <div class="row">
+    <button type="button" id="loadJsonBtn">Load Lesson</button>
+    <button type="button" class="ghost" id="closeJson">Close</button>
+  </div>
+  <p id="jsonErr" style="color:var(--bad);margin-top:6px"></p>
+</dialog>
+
 <script id="app">
+// Dynamic PWA Manifest + Service Worker for true offline standalone support
+(function(){
+  try{
+    const base=location.origin+location.pathname.replace(/[^/]*$/,"");
+    const svgIcon="data:image/svg+xml,"+encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#7c3aed'/><stop offset='1' stop-color='#ec4899'/></linearGradient></defs><rect width='512' height='512' rx='112' fill='url(#g)'/><text x='256' y='330' font-size='240' text-anchor='middle'>🎬</text></svg>");
+    const manifest={
+      name:"LearnThroughMovies",
+      short_name:"LTM",
+      description:"Turn your notes into an animated video lesson",
+      start_url:base,
+      scope:base,
+      display:"standalone",
+      background_color:"#f6f3ff",
+      theme_color:"#6d28d9",
+      icons:[{src:svgIcon,sizes:"512x512",type:"image/svg+xml",purpose:"any maskable"}]
+    };
+    const link=document.getElementById("pwa-manifest");
+    if(link&&location.protocol.startsWith("http")){
+      link.href="data:application/manifest+json,"+encodeURIComponent(JSON.stringify(manifest));
+    }
+    if("serviceWorker" in navigator&&location.protocol.startsWith("http")){
+      const swCode=`const C='ltm-v1';self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['./'])));self.skipWaiting()});self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(fetch(e.request).then(r=>{const cl=r.clone();caches.open(C).then(c=>c.put(e.request,cl));return r}).catch(()=>caches.match(e.request)))});`;
+      const swUrl=URL.createObjectURL(new Blob([swCode],{type:"application/javascript"}));
+      navigator.serviceWorker.register(swUrl).catch(()=>{});
+    }
+  }catch(e){}
+})();
+
+let deferredPrompt=null;
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredPrompt=e});
+
 const cl=document.documentElement.cloneNode(true);
 cl.querySelectorAll("script:not(#app)").forEach(n=>n.remove());
 const SRC="<!DOCTYPE html>\n"+cl.outerHTML;
 const OFFLINE=/*DATA*/null;
 const $=id=>document.getElementById(id);
-let texts=[],imgs=[],fileNames=[],scenes=[],cur=0,playing=false,muted=false,timers=[],score=0,answered={},spokenDone=false,revealDone=false,mode="watch",N=10,rate=1,L="en",CL="en",basic=false,speechGen=0,voices=[];
+
+let texts=[],imgs=[],fileNames=[],scenes=[],allScenes=[],cur=0,playing=false,muted=false,timers=[],score=0,answered={},spokenDone=false,revealDone=false,mode="watch",N=10,rate=1,L="en",AL="same",CL="en",basic=false,speechGen=0,voices=[],wordSpans=[];
 
 const show=(...ids)=>["setup","loading","player","end"].forEach(s=>$(s).classList.toggle("hide",!ids.includes(s)));
 const EM=["📘","💡","🧠","🔬","⚙️","📈","🧩","🎯","🌍","🚀","🔗","✅"];
 
 const T={
-  en:{h1:"Turn your notes into a video lesson",hsub:"Animated slides, a voice that reads to you, and quiz checkpoints.",go:"✨ Create explainer",nslides:"NUMBER OF SLIDES",langl:"LANGUAGE",up:"📎 Upload notes",mic:"🎤 Dictate",watch:"🎬 Watch",listen:"🎧 Listen",play:"▶ Play",pause:"⏸ Pause",replay2:"↺ Replay",slide:"Slide {a} of {b}",cp:"🧪 Checkpoint: ",ok:"Correct! ",no:"Not quite. ",inst:"📲 Install app",off:"⬇️ Save for offline",again:"↺ Watch again",newn:"New notes",scsub:"Quiz score for this explainer.",donesub:"You listened to the whole explainer.",ph:"Paste your notes here, or use the mic or upload…",nonotes:"Add some notes first.",load:"Reading your notes…",chip:"slides",novoice:"No Telugu voice found on this device. Install Telugu text-to-speech in your phone settings.",offok:"✓ Saved. Open the file on your phone — it works without internet.",offno:"Couldn’t save the file here."},
-  te:{h1:"మీ నోట్స్‌ను వీడియో పాఠంగా మార్చండి",hsub:"యానిమేటెడ్ స్లైడ్‌లు, మీకు చదివి వినిపించే గొంతు, క్విజ్ చెక్‌పాయింట్లు.",go:"✨ వివరణ సృష్టించండి",nslides:"స్లైడ్ల సంఖ్య",langl:"భాష",up:"📎 నోట్స్ అప్‌లోడ్",mic:"🎤 మాట్లాడండి",watch:"🎬 చూడండి",listen:"🎧 వినండి",play:"▶ ప్లే",pause:"⏸ పాజ్",replay2:"↺ మళ్ళీ",slide:"స్లైడ్ {a} / {b}",cp:"🧪 చెక్‌పాయింట్: ",ok:"సరైనది! ",no:"సరిగ్గా లేదు. ",inst:"📲 యాప్ ఇన్‌స్టాల్",off:"⬇️ ఆఫ్‌లైన్ కోసం సేవ్",again:"↺ మళ్ళీ చూడండి",newn:"కొత్త నోట్స్",scsub:"ఈ వివరణకు క్విజ్ స్కోర్.",donesub:"మీరు మొత్తం వివరణను విన్నారు.",ph:"మీ నోట్స్ ఇక్కడ పేస్ట్ చేయండి…",nonotes:"ముందు నోట్స్ జోడించండి.",load:"మీ నోట్స్ చదువుతున్నాం…",chip:"స్లైడ్లు",novoice:"ఈ పరికరంలో తెలుగు వాయిస్ కనిపించలేదు. ఫోన్ సెట్టింగ్స్‌లో తెలుగు టెక్స్ట్-టు-స్పీచ్ ఇన్‌స్టాల్ చేయండి.",offok:"✓ సేవ్ అయింది. ఫైల్‌ను ఫోన్‌లో తెరవండి — ఇంటర్నెట్ లేకుండా పనిచేస్తుంది.",offno:"ఇక్కడ ఫైల్ సేవ్ చేయలేకపోయాం."}
+  en:{h1:"Turn your notes into a video lesson",hsub:"Animated slides, karaoke voice narration, and quiz checkpoints.",go:"✨ Create explainer",nslides:"NUMBER OF SLIDES",langl:"SLIDE LANGUAGE",audiol:"VOICE LANGUAGE",up:"📎 Upload notes",imp:"📋 Paste AI JSON",mic:"🎤 Dictate",watch:"🎬 Watch",movie:"🍿 Movie",listen:"🎧 Listen",play:"▶ Play",pause:"⏸ Pause",replay2:"↺ Replay",slide:"Slide {a} of {b}",cp:"🧪 Checkpoint: ",ok:"Correct! ",no:"Not quite. ",inst:"📲 Install",lib:"📚 Library",ai:"🔑 AI Key",savelib:"💾 Save to Library",off:"⬇️ Save HTML",again:"↺ Watch again",revmiss:"🎯 Review Missed",expn:"📄 Study Notes",expc:"🗂️ Flashcards CSV",newn:"New notes",scsub:"Quiz score for this explainer.",donesub:"You completed the entire explainer.",ph:"Paste your notes here, or use the mic or upload…",nonotes:"Add some notes first.",load:"Reading your notes…",chip:"slides",novoice:"No Telugu voice found on this device. Install Telugu TTS in phone settings.",offok:"✓ Saved.",offno:"Couldn’t save file.",libsaved:"✓ Saved to Library!"},
+  te:{h1:"మీ నోట్స్‌ను వీడియో పాఠంగా మార్చండి",hsub:"యానిమేటెడ్ స్లైడ్‌లు, కరోకే వాయిస్, క్విజ్ చెక్‌పాయింట్లు.",go:"✨ వివరణ సృష్టించండి",nslides:"స్లైడ్ల సంఖ్య",langl:"స్లైడ్ భాష",audiol:"వాయిస్ భాష",up:"📎 నోట్స్ అప్‌లోడ్",imp:"📋 JSON పేస్ట్",mic:"🎤 మాట్లాడండి",watch:"🎬 చూడండి",movie:"🍿 మూవీ",listen:"🎧 వినండి",play:"▶ ప్లే",pause:"⏸ పాజ్",replay2:"↺ మళ్ళీ",slide:"స్లైడ్ {a} / {b}",cp:"🧪 చెక్‌పాయింట్: ",ok:"సరైనది! ",no:"సరిగ్గా లేదు. ",inst:"📲 ఇన్‌స్టాల్",lib:"📚 లైబ్రరీ",ai:"🔑 AI కీ",savelib:"💾 లైబ్రరీలో సేవ్",off:"⬇️ HTML సేవ్",again:"↺ మళ్ళీ చూడండి",revmiss:"🎯 తప్పులను చూడండి",expn:"📄 స్టడీ నోట్స్",expc:"🗂️ ఫ్లాష్‌కార్డ్స్ CSV",newn:"కొత్త నోట్స్",scsub:"ఈ వివరణకు క్విజ్ స్కోర్.",donesub:"మీరు మొత్తం వివరణను పూర్తి చేశారు.",ph:"మీ నోట్స్ ఇక్కడ పేస్ట్ చేయండి…",nonotes:"ముందు నోట్స్ జోడించండి.",load:"మీ నోట్స్ చదువుతున్నాం…",chip:"స్లైడ్లు",novoice:"ఈ పరికరంలో తెలుగు వాయిస్ కనిపించలేదు. ఫోన్ సెట్టింగ్స్‌లో తెలుగు TTS ఇన్‌స్టాల్ చేయండి.",offok:"✓ సేవ్ అయింది.",offno:"ఫైల్ సేవ్ చేయలేకపోయాం.",libsaved:"✓ లైబ్రరీలో సేవ్ అయింది!"}
 };
 const t=k=>(T[L]&&T[L][k])||T.en[k];
 
-function loadVoices(){
-  if("speechSynthesis" in window){
-    voices=speechSynthesis.getVoices()||[];
-  }
+function getApiKey(){try{return localStorage.getItem("ltm_gemini_key")||""}catch(e){return""}}
+function updateAiStatus(){
+  const k=getApiKey();
+  const hasClaude=typeof claude!=="undefined";
+  $("aiStatus").textContent=hasClaude?"✨ Built-in AI active":(k?"✨ Gemini AI active (using your saved key)":"ℹ️ Basic mode active — add a free Gemini API key or Paste AI JSON for full AI lessons");
 }
+
+function loadVoices(){if("speechSynthesis" in window)voices=speechSynthesis.getVoices()||[]}
 loadVoices();
-if("speechSynthesis" in window){
-  speechSynthesis.onvoiceschanged=loadVoices;
-}
+if("speechSynthesis" in window)speechSynthesis.onvoiceschanged=loadVoices;
 
 function buildChips(){
   $("counts").textContent="";
   [6,8,10,12].forEach(n=>{
-    const b=document.createElement("button");
-    b.type="button";
-    b.className="chip"+(n===N?" sel":"");
+    const b=document.createElement("button");b.type="button";b.className="chip"+(n===N?" sel":"");
     b.textContent=n+" "+t("chip");
-    b.onclick=()=>{
-      N=n;
-      [...$("counts").children].forEach(c=>c.classList.remove("sel"));
-      b.classList.add("sel");
-    };
+    b.onclick=()=>{N=n;[...$("counts").children].forEach(c=>c.classList.remove("sel"));b.classList.add("sel")};
     $("counts").appendChild(b);
   });
   $("langs").textContent="";
   [["en","English"],["te","తెలుగు"]].forEach(([c,n])=>{
-    const b=document.createElement("button");
-    b.type="button";
-    b.className="chip"+(c===L?" sel":"");
-    b.textContent=n;
-    b.onclick=()=>{L=c;applyLang()};
+    const b=document.createElement("button");b.type="button";b.className="chip"+(c===L?" sel":"");
+    b.textContent=n;b.onclick=()=>{L=c;applyLang()};
     $("langs").appendChild(b);
+  });
+  $("alangs").textContent="";
+  [["same","Match Slide"],["en","English Voice"],["te","తెలుగు వాయిస్"]].forEach(([c,n])=>{
+    const b=document.createElement("button");b.type="button";b.className="chip"+(c===AL?" sel":"");
+    b.textContent=n;
+    b.onclick=()=>{AL=c;buildChips()};
+    $("alangs").appendChild(b);
   });
 }
 function applyLang(){
@@ -197,49 +302,32 @@ function applyLang(){
   $("notes").placeholder=t("ph");
   document.documentElement.lang=L;
   buildChips();
+  updateAiStatus();
 }
 applyLang();
 
+// File readers
 const CDN="https://cdnjs.cloudflare.com/ajax/libs/";
 const loadJS=src=>new Promise((res,rej)=>{
   if(document.querySelector('script[src="'+src+'"]'))return res();
-  const e=document.createElement("script");
-  e.src=src;
-  e.onload=res;
-  e.onerror=()=>rej(new Error("offline"));
-  document.head.appendChild(e);
+  const e=document.createElement("script");e.src=src;e.onload=res;e.onerror=()=>rej(new Error("offline"));document.head.appendChild(e);
 });
-async function ocr(src){
-  await loadJS(CDN+"tesseract.js/5.0.5/tesseract.min.js");
-  return (await Tesseract.recognize(src,"eng+tel")).data.text;
-}
-async function readDocx(f){
-  await loadJS(CDN+"mammoth/1.6.0/mammoth.browser.min.js");
-  return (await mammoth.extractRawText({arrayBuffer:await f.arrayBuffer()})).value;
-}
+async function ocr(src){await loadJS(CDN+"tesseract.js/5.0.5/tesseract.min.js");return(await Tesseract.recognize(src,"eng+tel")).data.text}
+async function readDocx(f){await loadJS(CDN+"mammoth/1.6.0/mammoth.browser.min.js");return(await mammoth.extractRawText({arrayBuffer:await f.arrayBuffer()})).value}
 async function readPdf(f){
   await loadJS(CDN+"pdf.js/3.11.174/pdf.min.js");
   pdfjsLib.GlobalWorkerOptions.workerSrc=CDN+"pdf.js/3.11.174/pdf.worker.min.js";
-  const pdf=await pdfjsLib.getDocument({data:await f.arrayBuffer()}).promise;
-  let out="";
+  const pdf=await pdfjsLib.getDocument({data:await f.arrayBuffer()}).promise;let out="";
   for(let i=1;i<=Math.min(pdf.numPages,40);i++){
-    const c=await (await pdf.getPage(i)).getTextContent();
-    let last=null,line="";
-    c.items.forEach(it=>{
-      const y=Math.round(it.transform[5]);
-      if(last!==null&&Math.abs(y-last)>3){out+=line.trim()+"\n";line=""}
-      line+=it.str+" ";
-      last=y;
-    });
+    const c=await(await pdf.getPage(i)).getTextContent();let last=null,line="";
+    c.items.forEach(it=>{const y=Math.round(it.transform[5]);if(last!==null&&Math.abs(y-last)>3){out+=line.trim()+"\n";line=""}line+=it.str+" ";last=y});
     out+=line.trim()+"\n\n";
   }
   if(out.replace(/\s/g,"").length<40){
     out="";
     for(let i=1;i<=Math.min(pdf.numPages,8);i++){
       const pg=await pdf.getPage(i),vp=pg.getViewport({scale:2}),cv=document.createElement("canvas");
-      cv.width=vp.width;cv.height=vp.height;
-      await pg.render({canvasContext:cv.getContext("2d"),viewport:vp}).promise;
-      out+=await ocr(cv)+"\n\n";
+      cv.width=vp.width;cv.height=vp.height;await pg.render({canvasContext:cv.getContext("2d"),viewport:vp}).promise;out+=await ocr(cv)+"\n\n";
     }
   }
   return out;
@@ -250,50 +338,101 @@ function updateFileUI(){
   $("files").textContent=total?("📎 "+total+" file(s): "+fileNames.join(", ")):"";
   $("clrfiles").classList.toggle("hide",total===0);
 }
-$("clrfiles").onclick=()=>{
-  texts=[];imgs=[];fileNames=[];
-  updateFileUI();
-};
-$("upb").onclick=()=>{
-  try{$("file").click()}catch(e){$("err").textContent="Upload is blocked here. Paste your text instead."}
-};
+$("clrfiles").onclick=()=>{texts=[];imgs=[];fileNames=[];updateFileUI()};
+$("upb").onclick=()=>{try{$("file").click()}catch(e){$("err").textContent="Upload is blocked here. Paste your text instead."}};
 $("file").onchange=async e=>{
-  const inClaude=typeof claude!=="undefined";
-  $("err").textContent="";
+  const inClaude=typeof claude!=="undefined";$("err").textContent="";
   for(const f of e.target.files){
-    const n=f.name.toLowerCase();
-    $("files").textContent="⏳ "+f.name+" …";
+    const n=f.name.toLowerCase();$("files").textContent="⏳ "+f.name+" …";
     try{
-      if(f.type.startsWith("image/")){
-        if(inClaude)imgs.push(f);
-        else texts.push(await ocr(f));
+      if(n.endsWith(".json")){
+        const obj=JSON.parse(await f.text());
+        if(obj&&Array.isArray(obj.scenes)&&obj.scenes.length){loadDeck(obj);e.target.value="";return}
       }
+      if(f.type.startsWith("image/")){if(inClaude)imgs.push(f);else texts.push(await ocr(f))}
       else if(n.endsWith(".pdf"))texts.push(await readPdf(f));
       else if(n.endsWith(".docx"))texts.push(await readDocx(f));
       else texts.push(await f.text());
       fileNames.push(f.name);
-    }catch(err){
-      $("err").textContent="Couldn’t read "+f.name+". Check your internet connection, or paste the text instead.";
-    }
+    }catch(err){$("err").textContent="Couldn’t read "+f.name+"."}
   }
-  updateFileUI();
-  e.target.value="";
+  updateFileUI();e.target.value="";
 };
 
-$("inst").onclick=()=>$("dlg").showModal();
+// Dialogs
+$("homeBtn").onclick=()=>{clear();show("setup")};
+$("inst").onclick=async()=>{
+  if(deferredPrompt){deferredPrompt.prompt();const{outcome}=await deferredPrompt.userChoice;if(outcome==="accepted")deferredPrompt=null;return}
+  $("dlg").showModal();
+};
 $("close").onclick=()=>$("dlg").close();
-$("copy").onclick=async()=>{
-  try{await navigator.clipboard.writeText(location.href);$("copy").textContent="Copied ✓"}
-  catch(e){$("copy").textContent="Copy from address bar"}
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$("copy").textContent="Copied ✓"}catch(e){$("copy").textContent="Copy from address bar"}};
+
+$("setBtn").onclick=()=>{$("apiKeyInput").value=getApiKey();$("keyMsg").textContent="";$("aiDlg").showModal()};
+$("closeAi").onclick=()=>$("aiDlg").close();
+$("saveKey").onclick=()=>{
+  const v=$("apiKeyInput").value.trim();
+  try{localStorage.setItem("ltm_gemini_key",v);$("keyMsg").textContent="✓ Saved!";updateAiStatus()}catch(e){$("keyMsg").textContent="Storage blocked."}
+};
+$("clearKey").onclick=()=>{
+  try{localStorage.removeItem("ltm_gemini_key");$("apiKeyInput").value="";$("keyMsg").textContent="Removed.";updateAiStatus()}catch(e){}
 };
 
+// Paste JSON Modal
+$("jsonBtn").onclick=()=>{$("jsonInput").value="";$("jsonErr").textContent="";$("jsonDlg").showModal()};
+$("closeJson").onclick=()=>$("jsonDlg").close();
+$("copyPromptBtn").onclick=async()=>{
+  const notes=$("notes").value.trim()||"[PASTE YOUR NOTES HERE]";
+  const lang=L==="te"?"Telugu (తెలుగు)":"English";
+  const p=`Turn these notes into a ${N}-slide video-explainer JSON. Return ONLY valid JSON (no markdown):
+{"title":"Lesson Title","scenes":[{"emoji":"📘","title":"Slide Title","narration":"3-4 friendly spoken sentences.","flow":["Step 1","Step 2","Step 3"],"points":["Bullet 1","Bullet 2","Bullet 3"],"quiz":{"q":"Question?","options":["A","B","C","D"],"answer":0,"why":"Short explanation"}}]}
+Write ALL text in ${lang}.\n\nNOTES:\n${notes}`;
+  try{await navigator.clipboard.writeText(p);$("copyPromptBtn").textContent="✓ Prompt Copied!"}catch(e){$("jsonErr").textContent="Clipboard blocked."}
+};
+$("loadJsonBtn").onclick=()=>{
+  try{
+    const raw=$("jsonInput").value.trim().replace(/^```json\s*/i,"").replace(/```$/,"");
+    const obj=JSON.parse(raw);
+    if(!obj||!Array.isArray(obj.scenes)||!obj.scenes.length)throw new Error("Invalid scenes array.");
+    $("jsonDlg").close();
+    loadDeck(obj);
+  }catch(e){$("jsonErr").textContent="Invalid JSON: "+e.message}
+};
+
+// Saved Library
+function getLibrary(){try{return JSON.parse(localStorage.getItem("ltm_library")||"[]")}catch(e){return[]}}
+function setLibrary(arr){try{localStorage.setItem("ltm_library",JSON.stringify(arr.slice(0,25)))}catch(e){}}
+function renderLibrary(){
+  const list=getLibrary(),box=$("libList");box.textContent="";
+  if(!list.length){box.innerHTML='<p class="sub">No saved lessons yet. Create a lesson and tap <b>💾 Save to Library</b>.</p>';return}
+  list.forEach((item,idx)=>{
+    const row=document.createElement("div");row.className="lib-item";
+    const meta=document.createElement("div");meta.className="lib-meta";
+    meta.innerHTML=`<div class="lib-title">${item.title||"Untitled Lesson"}</div><div class="lib-sub">${item.scenes.length} slides · ${item.date||""}</div>`;
+    const acts=document.createElement("div");acts.className="row";
+    const openB=document.createElement("button");openB.type="button";openB.className="sm";openB.textContent="Open";
+    openB.onclick=()=>{$("libDlg").close();loadDeck(item)};
+    const delB=document.createElement("button");delB.type="button";delB.className="ghost sm";delB.textContent="🗑";
+    delB.onclick=()=>{const arr=getLibrary();arr.splice(idx,1);setLibrary(arr);renderLibrary()};
+    acts.append(openB,delB);row.append(meta,acts);box.appendChild(row);
+  });
+}
+$("libBtn").onclick=()=>{renderLibrary();$("libDlg").showModal()};
+$("closeLib").onclick=()=>$("libDlg").close();
+$("saveLibBtn").onclick=()=>{
+  const arr=getLibrary();
+  arr.unshift({title:document.title,lang:CL,scenes:allScenes,date:new Date().toLocaleDateString()});
+  setLibrary(arr);
+  document.querySelectorAll(".offmsg").forEach(m=>m.textContent=t("libsaved"));
+};
+
+// Dictation
 (async()=>{
   try{
     if(typeof claude==="undefined")return;
     const d=await claude.use("dictation");
     if(d){
-      $("mic").classList.remove("hide");
-      let on=false;
+      $("mic").classList.remove("hide");let on=false;
       d.onFinal(({text})=>{$("notes").value+=($("notes").value?" ":"")+text});
       d.onState(({state})=>{on=state==="listening";$("mic").textContent=on?"⏹":t("mic")});
       $("mic").onclick=()=>{on?d.stop():d.start().catch(()=>{})};
@@ -301,31 +440,21 @@ $("copy").onclick=async()=>{
   }catch(e){}
 })();
 
+// Basic Fallback Generator
 function escReg(s){return s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}
 function basicScenes(txt,n){
-  const lines=txt.split(/\n+/).map(x=>x.trim()).filter(Boolean),items=[];
-  let head="";
+  const lines=txt.split(/\n+/).map(x=>x.trim()).filter(Boolean),items=[];let head="";
   const words=x=>(x.match(/[\p{L}\p{M}]{4,}/gu)||[]);
   for(const ln of lines){
-    if(/^#/.test(ln)||(ln.length<60&&!/[.!?।:,]$/.test(ln)&&lines.length>1)){
-      head=ln.replace(/^#+\s*/,"");
-      continue;
-    }
-    (ln.match(/[^.!?।]+[.!?।]*/g)||[]).forEach(x=>{
-      x=x.trim();
-      if(x.length>12)items.push({h:head,x});
-    });
+    if(/^#/.test(ln)||(ln.length<60&&!/[.!?।:,]$/.test(ln)&&lines.length>1)){head=ln.replace(/^#+\s*/,"");continue}
+    (ln.match(/[^.!?।]+[.!?।]*/g)||[]).forEach(x=>{x=x.trim();if(x.length>12)items.push({h:head,x})});
   }
   if(!items.length)return[];
-  n=Math.min(n,items.length);
-  const per=items.length/n,chunks=[];
+  n=Math.min(n,items.length);const per=items.length/n,chunks=[];
   for(let i=0;i<n;i++)chunks.push(items.slice(Math.round(i*per),Math.round((i+1)*per)));
   const pool=[...new Set([].concat(...items.map(o=>words(o.x))))];
   const shuf=a=>a.slice().sort(()=>Math.random()-.5);
-  const short=x=>{
-    const w=x.replace(/[.!?।]+$/,"").split(/\s+/);
-    return w.length>12?w.slice(0,12).join(" ")+"…":w.join(" ");
-  };
+  const short=x=>{const w=x.replace(/[.!?।]+$/,"").split(/\s+/);return w.length>12?w.slice(0,12).join(" ")+"…":w.join(" ")};
   return chunks.filter(c=>c.length).map((c,i)=>{
     const pts=c.slice(0,4).map(o=>short(o.x));
     const qs=c.find(o=>words(o.x).length)||c[0];
@@ -334,51 +463,66 @@ function basicScenes(txt,n){
     const ok=ans&&opts.length>=3;
     const blanked=ans?qs.x.replace(new RegExp("(?<![\\p{L}\\p{M}])"+escReg(ans)+"(?![\\p{L}\\p{M}])","u"),"_____"):qs.x;
     return{
-      emoji:EM[i%EM.length],
-      title:c[0].h||c[0].x.split(/\s+/).slice(0,6).join(" "),
-      narration:c.slice(0,4).map(o=>o.x).join(" "),
-      flow:pts.map(q=>q.split(/\s+/).slice(0,2).join(" ")),
-      points:pts,
+      emoji:EM[i%EM.length],title:c[0].h||c[0].x.split(/\s+/).slice(0,6).join(" "),
+      narration:c.slice(0,4).map(o=>o.x).join(" "),flow:pts.map(q=>q.split(/\s+/).slice(0,2).join(" ")),points:pts,
       quiz:ok?{q:blanked,options:opts,answer:opts.indexOf(ans),why:qs.x}:{q:"Ready to move on?",options:["Yes","Review again"],answer:0,why:""}
     };
   });
 }
 function basicMode(notes){
-  const r=basicScenes(notes,N);
-  if(!r.length)return false;
-  scenes=r;
-  basic=true;
-  CL=/[\u0C00-\u0C7F]/.test(notes)?"te":L;
-  document.title="LTM-LearnThroughMovies";
-  start();
-  return true;
+  const r=basicScenes(notes,N);if(!r.length)return false;
+  allScenes=scenes=r;basic=true;CL=/[\u0C00-\u0C7F]/.test(notes)?"te":L;document.title="LTM-LearnThroughMovies";start();return true;
+}
+
+// Gemini Direct API Caller
+async function generateWithGemini(apiKey,notes,numSlides,lang){
+  const prompt=`You turn student notes into a video-explainer script. Use ONLY the notes provided. Return ONLY valid JSON (no markdown fences):
+{"title":"Lesson Title","scenes":[{"emoji":"📘","title":"Slide Title","narration":"3-4 friendly spoken sentences","flow":["Step 1","Step 2","Step 3"],"points":["Bullet 1","Bullet 2","Bullet 3"],"quiz":{"q":"Question?","options":["Option 1","Option 2","Option 3","Option 4"],"answer":0,"why":"Explanation"}}]}
+Create exactly ${numSlides} slides covering ALL of the notes in order. Write ALL text in ${lang}.
+
+NOTES:
+${notes}`;
+  const res=await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key="+encodeURIComponent(apiKey),{
+    method:"POST",
+    headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:"application/json"}})
+  });
+  if(!res.ok)throw new Error("Gemini API error ("+res.status+")");
+  const data=await res.json();
+  const raw=data.candidates?.[0]?.content?.parts?.[0]?.text||"{}";
+  return JSON.parse(raw);
 }
 
 $("go").onclick=async()=>{
-  basic=false;
-  $("err").textContent="";
+  basic=false;$("err").textContent="";
   const notes=[$("notes").value.trim(),...texts].filter(Boolean).join("\n\n").slice(0,16000);
   if(!notes&&!imgs.length){$("err").textContent=t("nonotes");return}
   show("loading");
   try{
     const sample=typeof claude!=="undefined"?await claude.use("sample"):null;
-    if(!sample){
-      if(!basicMode(notes)){
-        show("setup");
-        $("err").textContent="Add some text, a PDF, a Word file or a photo of your notes.";
-      }
+    const apiKey=getApiKey();
+    const lang=L==="te"?"Telugu, using Telugu script (తెలుగు)":"English";
+    CL=L;
+
+    if(!sample&&apiKey&&notes){
+      $("ltxt").textContent=t("load")+" (Gemini AI…)";
+      const r=await generateWithGemini(apiKey,notes,N,lang);
+      const valid=(r.scenes||[]).filter(x=>x&&x.title&&x.quiz&&Array.isArray(x.quiz.options)&&x.quiz.options.length);
+      if(!valid.length)throw new Error("Empty response from Gemini.");
+      allScenes=scenes=valid;
+      document.title=r.title||"Explainer";
+      start();
       return;
     }
-    const opts={};
-    if(imgs.length){
-      const l=await sample.limits();
-      if(l&&l.images)opts.images=imgs.slice(0,5);
+
+    if(!sample){
+      if(!basicMode(notes)){show("setup");$("err").textContent="Add some text, a PDF, a Word file, or a Gemini API key."}
+      return;
     }
-    const lang=L==="te"?"Telugu, using Telugu script (తెలుగు)":"English";
-    const all=[];
-    let title="";
-    const per=3;
-    CL=L;
+
+    const opts={};
+    if(imgs.length){const l=await sample.limits();if(l&&l.images)opts.images=imgs.slice(0,5)}
+    const all=[];let title="";const per=3;
     for(let a=0;a<N;a+=per){
       const b=Math.min(N,a+per);
       $("ltxt").textContent=t("load")+" ("+(a+1)+"–"+b+" / "+N+")";
@@ -395,8 +539,8 @@ ${notes||"(see attached images)"}`;
       if(!title)title=r.title||"";
       (r.scenes||[]).filter(x=>x&&x.title&&x.quiz&&Array.isArray(x.quiz.options)&&x.quiz.options.length).forEach(x=>all.push(x));
     }
-    scenes=all;
-    if(!scenes.length)throw new Error("Couldn’t build slides from those notes.");
+    if(!all.length)throw new Error("Couldn’t build slides from those notes.");
+    allScenes=scenes=all;
     document.title=title||"Explainer";
     start();
   }catch(e){
@@ -406,11 +550,24 @@ ${notes||"(see attached images)"}`;
   }
 };
 
-function start(){
+function loadDeck(obj){
+  allScenes=scenes=obj.scenes;
+  CL=obj.lang||L;
+  basic=false;
+  document.title=obj.title||"Explainer";
+  start();
+}
+
+function start(subset){
+  scenes=subset||allScenes;
   cur=0;score=0;answered={};
   document.querySelectorAll(".offmsg").forEach(m=>m.textContent="");
   $("dots").textContent="";
-  scenes.forEach(()=>$("dots").appendChild(document.createElement("i")));
+  scenes.forEach((_,idx)=>{
+    const d=document.createElement("i");
+    d.onclick=()=>load(idx);
+    $("dots").appendChild(d);
+  });
   show("player");
   load(0);
 }
@@ -418,21 +575,39 @@ function stopSpeech(){
   speechGen++;
   try{speechSynthesis.cancel()}catch(e){}
   $("stage").classList.remove("speaking");
+  wordSpans.forEach(s=>s.classList.remove("hi"));
 }
-function clear(){
-  timers.forEach(t=>clearTimeout(t));
-  timers=[];
-  stopSpeech();
+function clear(){timers.forEach(t=>clearTimeout(t));timers=[];stopSpeech()}
+
+function renderCaption(text){
+  const cap=$("cap");cap.textContent="";wordSpans=[];
+  if(!text)return;
+  const tokens=text.split(/(\s+)/);
+  let charPos=0;
+  tokens.forEach(tok=>{
+    if(/\s+/.test(tok)){
+      cap.appendChild(document.createTextNode(tok));
+    }else{
+      const sp=document.createElement("span");
+      sp.className="kw";
+      sp.textContent=tok;
+      sp.dataset.start=charPos;
+      sp.dataset.end=charPos+tok.length;
+      cap.appendChild(sp);
+      wordSpans.push(sp);
+    }
+    charPos+=tok.length;
+  });
 }
+
 function load(i){
-  clear();
-  cur=i;playing=false;spokenDone=false;revealDone=false;
+  clear();cur=i;playing=false;spokenDone=false;revealDone=false;
   const s=scenes[i];
   [...$("dots").children].forEach((d,k)=>{d.className=k<i?"d":k===i?"c":""});
   $("count").textContent=(basic?"Basic · ":"")+t("slide").replace("{a}",i+1).replace("{b}",scenes.length);
   $("ico").textContent=s.emoji||EM[i%EM.length];
   $("stitle").textContent=s.title;
-  $("cap").textContent=s.narration||"";
+  renderCaption(s.narration||"");
   const fl=$("flow");fl.textContent="";
   (s.flow||[]).forEach((txt,k)=>{
     if(k){const a=document.createElement("span");a.className="arrow";a.textContent="→";fl.appendChild(a)}
@@ -444,55 +619,107 @@ function load(i){
   $("play").textContent=t("play");
   $("prev").disabled=i===0;
 }
-function say(text,done){
+
+function effectiveVoiceLang(){return AL==="same"?CL:AL}
+
+function say(text,done,trackKaraoke){
   const gen=++speechGen;
   const fallbackMs=Math.max(2500,(text||"").split(/\s+/).length*380/rate);
   if(muted||!("speechSynthesis" in window)||!text){
-    timers.push(setTimeout(()=>{if(gen===speechGen)done()},fallbackMs));
+    // Simulated karaoke highlight when muted
+    if(trackKaraoke&&wordSpans.length){
+      const wStep=fallbackMs/wordSpans.length;
+      wordSpans.forEach((sp,idx)=>{
+        timers.push(setTimeout(()=>{
+          if(gen!==speechGen)return;
+          wordSpans.forEach(w=>w.classList.remove("hi"));
+          sp.classList.add("hi");
+        },wStep*idx));
+      });
+    }
+    timers.push(setTimeout(()=>{if(gen===speechGen){wordSpans.forEach(w=>w.classList.remove("hi"));done()}},fallbackMs));
     return;
   }
   loadVoices();
+  const vLang=effectiveVoiceLang();
   const u=new SpeechSynthesisUtterance(text);
   u.rate=rate;
-  u.lang=CL==="te"?"te-IN":"en-US";
-  const vv=voices.find(v=>v.lang.toLowerCase().replace("_","-").startsWith(CL));
+  u.lang=vLang==="te"?"te-IN":"en-US";
+  const vv=voices.find(v=>v.lang.toLowerCase().replace("_","-").startsWith(vLang));
   if(vv)u.voice=vv;
-  $("vn").textContent=(!vv&&CL==="te"&&voices.length)?t("novoice"):"";
+  $("vn").textContent=(!vv&&vLang==="te"&&voices.length)?t("novoice"):"";
   u.onstart=()=>{if(gen===speechGen)$("stage").classList.add("speaking")};
+  if(trackKaraoke){
+    u.onboundary=e=>{
+      if(gen!==speechGen||e.name!=="word")return;
+      const idx=e.charIndex;
+      wordSpans.forEach(sp=>{
+        const s=Number(sp.dataset.start),en=Number(sp.dataset.end);
+        sp.classList.toggle("hi",idx>=s&&idx<=en+1);
+      });
+    };
+  }
   u.onend=u.onerror=()=>{
     if(gen!==speechGen)return;
     $("stage").classList.remove("speaking");
+    wordSpans.forEach(w=>w.classList.remove("hi"));
     done();
   };
   speechSynthesis.speak(u);
 }
+
 function play(){
-  const s=scenes[cur];
-  playing=true;
-  $("play").textContent=t("pause");
+  const s=scenes[cur];playing=true;$("play").textContent=t("pause");
   const els=[...document.querySelectorAll("#flow .node, #flow .arrow, #pts li")];
   els.forEach(e=>e.classList.remove("on"));
   const listen=mode==="listen";
+  const movie=mode==="movie";
   const pts=(s.points||[]).join(". ");
   const text=listen?(s.title+". "+(s.narration||"")+" Key points. "+pts+"."):(s.narration||"");
   const dur=Math.max(5000,(s.narration||"").split(/\s+/).length*380/rate);
   const step=dur/(els.length+1);
   els.forEach((e,k)=>timers.push(setTimeout(()=>e.classList.add("on"),step*(k+1))));
-  if(listen){
+  if(listen||movie){
     say(text,()=>{
       if(!playing)return;
       if(cur>=scenes.length-1)finish();
       else{load(cur+1);play()}
-    });
+    },!listen);
     return;
   }
   timers.push(setTimeout(()=>{revealDone=true;maybeQuiz()},dur));
-  say(text,()=>{spokenDone=true;maybeQuiz()});
+  say(text,()=>{spokenDone=true;maybeQuiz()},true);
 }
 function maybeQuiz(){if(playing&&spokenDone&&revealDone)showQuiz()}
+
+function renderQuizBlock(q,slideIdx,container){
+  const wrap=document.createElement("div");wrap.style.marginBottom="16px";
+  const bTitle=document.createElement("b");bTitle.textContent=(mode==="movie"?`Slide ${slideIdx+1}: `:t("cp"))+q.q;
+  const box=document.createElement("div");
+  const whyP=document.createElement("p");whyP.className="sub";
+  q.options.forEach((o,k)=>{
+    const b=document.createElement("button");b.type="button";b.className="opt";b.textContent=o;
+    b.onclick=()=>{
+      if(answered[slideIdx]!==undefined)return;
+      answered[slideIdx]=k;
+      if(k===q.answer)score++;
+      [...box.children].forEach((c,j)=>{if(j===q.answer)c.classList.add("ok");else if(j===k)c.classList.add("bad")});
+      whyP.textContent=t(k===q.answer?"ok":"no")+(q.why||"");
+      updateEndScore();
+    };
+    box.appendChild(b);
+  });
+  if(answered[slideIdx]!==undefined){
+    const k=answered[slideIdx];
+    [...box.children].forEach((c,j)=>{if(j===q.answer)c.classList.add("ok");else if(j===k)c.classList.add("bad")});
+    whyP.textContent=t(k===q.answer?"ok":"no")+(q.why||"");
+  }
+  wrap.append(bTitle,box,whyP);
+  container.appendChild(wrap);
+}
+
 function showQuiz(){
-  playing=false;
-  $("play").textContent=t("replay2");
+  playing=false;$("play").textContent=t("replay2");
   document.querySelectorAll("#flow .node, #flow .arrow, #pts li").forEach(e=>e.classList.add("on"));
   const q=scenes[cur].quiz;
   $("quiz").classList.remove("hide");
@@ -500,134 +727,126 @@ function showQuiz(){
   $("qw").textContent="";
   const box=$("qo");box.textContent="";
   q.options.forEach((o,k)=>{
-    const b=document.createElement("button");
-    b.type="button";
-    b.className="opt";
-    b.textContent=o;
+    const b=document.createElement("button");b.type="button";b.className="opt";b.textContent=o;
     b.onclick=()=>{
       if(answered[cur]!==undefined)return;
-      answered[cur]=k;
-      if(k===q.answer)score++;
-      [...box.children].forEach((c,j)=>{
-        if(j===q.answer)c.classList.add("ok");
-        else if(j===k)c.classList.add("bad");
-      });
+      answered[cur]=k;if(k===q.answer)score++;
+      [...box.children].forEach((c,j)=>{if(j===q.answer)c.classList.add("ok");else if(j===k)c.classList.add("bad")});
       $("qw").textContent=t(k===q.answer?"ok":"no")+(q.why||"");
     };
     box.appendChild(b);
   });
   if(answered[cur]!==undefined){
     const k=answered[cur];
-    [...box.children].forEach((c,j)=>{
-      if(j===q.answer)c.classList.add("ok");
-      else if(j===k)c.classList.add("bad");
-    });
+    [...box.children].forEach((c,j)=>{if(j===q.answer)c.classList.add("ok");else if(j===k)c.classList.add("bad")});
     $("qw").textContent=t(k===q.answer?"ok":"no")+(q.why||"");
   }
 }
-function finish(){
-  clear();
-  playing=false;
+
+function updateEndScore(){
   const nq=Object.keys(answered).length;
   $("score").textContent=nq?score+" / "+scenes.length:"🎉 Done!";
   $("sc2").textContent=nq?t("scsub"):t("donesub");
+  const missed=scenes.filter((s,idx)=>answered[idx]!==undefined&&answered[idx]!==s.quiz.answer);
+  $("reviewMissed").classList.toggle("hide",missed.length===0);
+}
+
+function finish(){
+  clear();playing=false;
+  const fBox=$("finalQuizBox");fBox.textContent="";
+  if(mode==="movie"){
+    const h=document.createElement("h3");h.textContent="🎬 Final Movie Quiz";fBox.appendChild(h);
+    scenes.forEach((s,idx)=>{if(s.quiz)renderQuizBlock(s.quiz,idx,fBox)});
+  }
+  updateEndScore();
   show("end");
 }
 
 $("play").onclick=()=>{
   if(playing){clear();playing=false;$("play").textContent=t("play");return}
-  load(cur);
-  play();
+  load(cur);play();
 };
-$("next").onclick=()=>{
-  if(cur>=scenes.length-1){finish();return}
-  const w=playing;
-  load(cur+1);
-  if(w)play();
-};
-$("prev").onclick=()=>{
-  if(cur>0){
-    const w=playing;
-    load(cur-1);
-    if(w)play();
-  }
-};
+$("next").onclick=()=>{if(cur>=scenes.length-1){finish();return}const w=playing;load(cur+1);if(w)play()};
+$("prev").onclick=()=>{if(cur>0){const w=playing;load(cur-1);if(w)play()}};
 $("mute").onclick=()=>{
-  muted=!muted;
-  $("mute").textContent=muted?"🔇":"🔊";
+  muted=!muted;$("mute").textContent=muted?"🔇":"🔊";
   if(muted&&playing){
     stopSpeech();
-    if(mode==="listen"){
+    if(mode==="listen"||mode==="movie"){
       const s=scenes[cur];
-      const text=s.title+". "+(s.narration||"")+" Key points. "+(s.points||[]).join(". ")+".";
-      say(text,()=>{
-        if(!playing)return;
-        if(cur>=scenes.length-1)finish();
-        else{load(cur+1);play()}
-      });
-    }else{
-      spokenDone=true;
-      maybeQuiz();
-    }
+      const text=mode==="listen"?(s.title+". "+(s.narration||"")+" Key points. "+(s.points||[]).join(". ")+"."):(s.narration||"");
+      say(text,()=>{if(!playing)return;if(cur>=scenes.length-1)finish();else{load(cur+1);play()}},mode!=="listen");
+    }else{spokenDone=true;maybeQuiz()}
   }
 };
 $("speed").onclick=()=>{
-  const r=[1,1.25,1.5,0.8];
-  rate=r[(r.indexOf(rate)+1)%r.length];
-  $("speed").textContent=rate+"×";
+  const r=[1,1.25,1.5,0.8];rate=r[(r.indexOf(rate)+1)%r.length];$("speed").textContent=rate+"×";
   if(playing){load(cur);play()}
 };
 function setMode(m){
   mode=m;
   $("mWatch").classList.toggle("sel",m==="watch");
+  $("mMovie").classList.toggle("sel",m==="movie");
   $("mListen").classList.toggle("sel",m==="listen");
   $("stage").classList.toggle("listen",m==="listen");
-  const keep=cur;
-  load(keep);
-  if(m==="listen"){
-    muted=false;
-    $("mute").textContent="🔊";
-    play();
-  }
+  const keep=cur;load(keep);
+  if(m==="listen"||m==="movie"){if(m==="listen"){muted=false;$("mute").textContent="🔊"}play()}
 }
 $("mWatch").onclick=()=>setMode("watch");
+$("mMovie").onclick=()=>setMode("movie");
 $("mListen").onclick=()=>setMode("listen");
-$("replay").onclick=start;
+
+$("replay").onclick=()=>start(allScenes);
+$("reviewMissed").onclick=()=>{
+  const missed=scenes.filter((s,idx)=>answered[idx]!==undefined&&answered[idx]!==s.quiz.answer);
+  if(missed.length)start(missed);
+};
+
+// Export Study Notes & Flashcards CSV
+function downloadBlob(filename,content,mime){
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([content],{type:mime}));
+  a.download=filename;a.click();
+}
+$("expNotes").onclick=()=>{
+  const md="# "+document.title+"\n\n"+scenes.map((s,i)=>`## ${i+1}. ${s.title}\n${(s.points||[]).map(p=>"- "+p).join("\n")}\n\n> ${s.narration||""}`).join("\n\n");
+  downloadBlob("LTM-Study-Notes.md",md,"text/markdown;charset=utf-8");
+};
+$("expCsv").onclick=()=>{
+  const esc=v=>'"'+String(v||"").replace(/"/g,'""')+'"';
+  const rows=[["Front (Question / Concept)","Back (Answer / Summary)"]];
+  scenes.forEach(s=>{
+    if(s.quiz&&s.quiz.options)rows.push([s.quiz.q,s.quiz.options[s.quiz.answer]+" — "+(s.quiz.why||"")]);
+    rows.push([s.title,(s.points||[]).join("; ")]);
+  });
+  downloadBlob("LTM-Flashcards.csv",rows.map(r=>r.map(esc).join(",")).join("\n"),"text/csv;charset=utf-8");
+};
+
 $("newn").onclick=()=>{
-  clear();
-  texts=[];imgs=[];fileNames=[];scenes=[];answered={};score=0;
-  updateFileUI();
-  $("notes").value="";
-  $("err").textContent="";
-  document.title="LTM-LearnThroughMovies";
-  show("setup");
+  clear();texts=[];imgs=[];fileNames=[];scenes=[];allScenes=[];answered={};score=0;
+  updateFileUI();$("notes").value="";$("err").textContent="";
+  document.title="LTM · LearnThroughMovies";show("setup");
 };
 
 document.querySelectorAll(".offbtn").forEach(b=>b.onclick=async()=>{
-  const msgs=document.querySelectorAll(".offmsg");
-  msgs.forEach(m=>m.textContent="");
+  const msgs=document.querySelectorAll(".offmsg");msgs.forEach(m=>m.textContent="");
+  const json=JSON.stringify({scenes:allScenes,lang:CL,title:document.title}).replace(/</g,"\\u003c");
+  const data=SRC.replace("/*DA"+"TA*/null",()=>json);
+  const nm=(document.title.replace(/[^A-Za-z0-9]+/g,"-").replace(/^-|-$/g,"")||"lesson").slice(0,40);
   try{
-    const d=await claude.use("downloads");
-    if(!d){msgs.forEach(m=>m.textContent=t("offno"));return}
-    const json=JSON.stringify({scenes,lang:CL,title:document.title}).replace(/</g,"\\u003c");
-    const data=SRC.replace("/*DA"+"TA*/null",()=>json);
-    const nm=(document.title.replace(/[^A-Za-z0-9]+/g,"-").replace(/^-|-$/g,"")||"lesson").slice(0,40);
-    await d.save({filename:"LTM-"+nm+".html",data});
+    if(typeof claude!=="undefined"){
+      const d=await claude.use("downloads");
+      if(d){await d.save({filename:"LTM-"+nm+".html",data});msgs.forEach(m=>m.textContent=t("offok"));return}
+    }
+    downloadBlob("LTM-"+nm+".html",data,"text/html;charset=utf-8");
     msgs.forEach(m=>m.textContent=t("offok"));
-  }catch(e){
-    msgs.forEach(m=>m.textContent=(e&&e.code==="declined")?"":t("offno"));
-  }
+  }catch(e){msgs.forEach(m=>m.textContent=t("offno"))}
 });
 
-if(typeof claude==="undefined")document.querySelectorAll(".offbtn").forEach(b=>b.classList.add("hide"));
 if(OFFLINE){
-  scenes=OFFLINE.scenes;
-  L=CL=OFFLINE.lang||"en";
-  document.title=OFFLINE.title||"LTM";
-  applyLang();
-  ["inst","newn"].forEach(i=>$(i).classList.add("hide"));
-  document.querySelectorAll(".offbtn").forEach(b=>b.classList.add("hide"));
-  start();
+  allScenes=scenes=OFFLINE.scenes;L=CL=OFFLINE.lang||"en";document.title=OFFLINE.title||"LTM";applyLang();
+  ["inst","newn","libBtn","setBtn"].forEach(i=>$(i).classList.add("hide"));
+  document.querySelectorAll(".offbtn").forEach(b=>b.classList.add("hide"));start();
 }
 </script>
 </body>
