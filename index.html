@@ -3,41 +3,60 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#6d28d9">
+<meta name="theme-color" content="#b45309">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="LTM">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c3aed'/%3E%3Cstop offset='1' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Ctext x='256' y='330' font-size='240' text-anchor='middle'%3E%F0%9F%8E%AC%3C/text%3E%3C/svg%3E">
-<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c3aed'/%3E%3Cstop offset='1' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Ctext x='256' y='330' font-size='240' text-anchor='middle'%3E%F0%9F%8E%AC%3C/text%3E%3C/svg%3E">
-<link rel="manifest" id="pwa-manifest" href="data:application/manifest+json,%7B%22name%22%3A%22LearnThroughMovies%22%2C%22short_name%22%3A%22LTM%22%2C%22description%22%3A%22Turn%20your%20notes%20into%20an%20animated%20video%20lesson%22%2C%22start_url%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23f6f3ff%22%2C%22theme_color%22%3A%22%236d28d9%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520512%2520512'%253E%253Cdefs%253E%253ClinearGradient%2520id%3D'g'%2520x1%3D'0'%2520y1%3D'0'%2520x2%3D'1'%2520y2%3D'1'%253E%253Cstop%2520offset%3D'0'%2520stop-color%3D'%25237c3aed'%2F%253E%253Cstop%2520offset%3D'1'%2520stop-color%3D'%2523ec4899'%2F%253E%253C%2FlinearGradient%253E%253C%2Fdefs%253E%253Crect%2520width%3D'512'%2520height%3D'512'%2520rx%3D'112'%2520fill%3D'url(%2523g)'%2F%253E%253Ctext%2520x%3D'256'%2520y%3D'330'%2520font-size%3D'240'%2520text-anchor%3D'middle'%253E%25F0%259F%258E%25AC%253C%2Ftext%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D">
-<title>LTM · LearnThroughMovies</title>
+<meta name="apple-mobile-web-app-title" content="Gurukul LTM">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ea580c'/%3E%3Cstop offset='1' stop-color='%23b45309'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Ctext x='256' y='330' font-size='240' text-anchor='middle'%3E%F0%9F%AA%94%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ea580c'/%3E%3Cstop offset='1' stop-color='%23b45309'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Ctext x='256' y='330' font-size='240' text-anchor='middle'%3E%F0%9F%AA%94%3C/text%3E%3C/svg%3E">
+<link rel="manifest" id="pwa-manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Gurukul%20LearnThroughMovies%22%2C%22short_name%22%3A%22Gurukul%20LTM%22%2C%22description%22%3A%22Turn%20your%20notes%20into%20a%20Gurukul%20Heritage%20video%20lesson%22%2C%22start_url%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23fbf4e4%22%2C%22theme_color%22%3A%22%23b45309%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520512%2520512'%253E%253Cdefs%3E%253ClinearGradient%2520id%3D'g'%2520x1%3D'0'%2520y1%3D'0'%2520x2%3D'1'%2520y2%3D'1'%253E%253Cstop%2520offset%3D'0'%2520stop-color%3D'%2523ea580c'%2F%253E%253Cstop%2520offset%3D'1'%2520stop-color%3D'%2523b45309'%2F%253E%253C%2FlinearGradient%3E%253C%2Fdefs%3E%253Crect%2520width%3D'512'%2520height%3D'512'%2520rx%3D'112'%2520fill%3D'url(%2523g)'%2F%253E%253Ctext%2520x%3D'256'%2520y%3D'330'%2520font-size%3D'240'%2520text-anchor%3D'middle'%253E%F0%9F%AA%94%3C%2Ftext%3E%3C%2Fsvg%3E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D">
+<title>Gurukul LTM · LearnThroughMovies</title>
 <style>
-:root{--bg:#f6f3ff;--card:rgba(255,255,255,.85);--ink:#1e1b2e;--mut:#6b6785;--acc:#7c3aed;--acc2:#ede7ff;--g1:#7c3aed;--g2:#ec4899;--ok:#15803d;--bad:#b91c1c;--line:#e2dcf5;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12101c;--card:rgba(34,30,52,.88);--ink:#f1eefb;--mut:#a19cc0;--acc:#a78bfa;--acc2:#2b2447;--ok:#4ade80;--bad:#f87171;--line:#3a3358;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#12101c;--card:rgba(34,30,52,.88);--ink:#f1eefb;--mut:#a19cc0;--acc:#a78bfa;--acc2:#2b2447;--ok:#4ade80;--bad:#f87171;--line:#3a3358;color-scheme:dark}
+/* Template 1: Gurukul Heritage Palette */
+:root{
+  --bg:#fbf4e4;--card:rgba(255,250,238,.92);--ink:#2c180c;--mut:#7c4a27;
+  --acc:#b45309;--acc2:#fdecc8;--g1:#d97706;--g2:#c2410c;--gold:#ca8a04;--teal:#0f766e;
+  --ok:#15803d;--bad:#b91c1c;--line:#e7cfa0;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#191009;--card:rgba(38,24,14,.92);--ink:#fef3c7;--mut:#d4a373;
+    --acc:#f59e0b;--acc2:#3a2210;--g1:#ea580c;--g2:#b45309;--gold:#eab308;--teal:#2dd4bf;
+    --ok:#4ade80;--bad:#f87171;--line:#6b3e1a;
+    color-scheme:dark
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#191009;--card:rgba(38,24,14,.92);--ink:#fef3c7;--mut:#d4a373;
+  --acc:#f59e0b;--acc2:#3a2210;--g1:#ea580c;--g2:#b45309;--gold:#eab308;--teal:#2dd4bf;
+  --ok:#4ade80;--bad:#f87171;--line:#6b3e1a;
+  color-scheme:dark
+}
+
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
 body{margin:0;color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);min-height:100vh;position:relative;overflow-x:hidden}
-body:before,body:after{content:"";position:fixed;width:340px;height:340px;border-radius:50%;filter:blur(80px);opacity:.35;z-index:-1;animation:float 14s ease-in-out infinite}
-body:before{background:var(--g1);top:-100px;left:-100px}
-body:after{background:var(--g2);bottom:-100px;right:-100px;animation-delay:-7s}
-@keyframes float{50%{transform:translate(40px,30px) scale(1.15)}}
+body:before,body:after{content:"";position:fixed;width:360px;height:360px;border-radius:50%;filter:blur(90px);opacity:.28;z-index:-1;animation:float 14s ease-in-out infinite}
+body:before{background:var(--g1);top:-110px;left:-110px}
+body:after{background:var(--teal);bottom:-110px;right:-110px;animation-delay:-7s}
+@keyframes float{50%{transform:translate(35px,25px) scale(1.12)}}
 main{max-width:760px;margin:0 auto;padding:16px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
-.logo{font-weight:800;letter-spacing:-.02em;font-size:1.05rem;cursor:pointer}
-.hero{text-align:center;padding:14px 0 8px}
-.hero .em{font-size:2.8rem;animation:bob 3s ease-in-out infinite;display:inline-block}
-@keyframes bob{50%{transform:translateY(-8px)}}
+.logo{font-weight:800;letter-spacing:-.02em;font-size:1.05rem;cursor:pointer;display:flex;align-items:center;gap:6px}
+.hero{text-align:center;padding:12px 0 8px}
+.hero .em{font-size:2.8rem;animation:bob 3.2s ease-in-out infinite;display:inline-block}
+@keyframes bob{50%{transform:translateY(-6px)}}
 h1{font-size:1.85rem;line-height:1.15;margin:6px 0;background:linear-gradient(90deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:-.02em}
 p.sub{color:var(--mut);margin:0 0 12px}
-.card{background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:22px;padding:16px;margin-bottom:12px;box-shadow:0 10px 30px -14px rgba(124,58,237,.35)}
-textarea,input[type="text"],input[type="password"]{width:100%;border:1px solid var(--line);border-radius:14px;padding:12px;background:transparent;color:var(--ink);font:inherit}
-textarea{min-height:140px;resize:vertical}
+.card{background:var(--card);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:2px solid var(--line);border-radius:22px;padding:16px;margin-bottom:12px;box-shadow:0 12px 30px -14px rgba(180,83,9,.28)}
+textarea,input[type="text"],input[type="password"]{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px;background:transparent;color:var(--ink);font:inherit}
+textarea{min-height:135px;resize:vertical}
 textarea:focus,input:focus{outline:2px solid var(--acc)}
 button,.btn{font:inherit;border:0;border-radius:14px;padding:10px 15px;background:linear-gradient(90deg,var(--g1),var(--g2));color:#fff;cursor:pointer;font-weight:700;transition:transform .15s,opacity .15s}
 button:active,.btn:active{transform:scale(.96)}
 button.ghost,.btn.ghost{background:var(--acc2);color:var(--acc)}
-button.sm{padding:7px 11px;font-size:.85rem;border-radius:11px}
+button.sm{padding:7px 11px;font-size:.84rem;border-radius:11px}
 button:disabled{opacity:.45;cursor:not-allowed}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .lbl{font-weight:700;font-size:.82rem;color:var(--mut);margin:14px 0 6px;letter-spacing:.03em;text-transform:uppercase}
@@ -49,41 +68,75 @@ button:disabled{opacity:.45;cursor:not-allowed}
 .dots{display:flex;gap:5px;margin-bottom:12px}
 .dots i{flex:1;height:6px;border-radius:6px;background:var(--line);transition:background .4s;cursor:pointer}
 .dots i.d{background:var(--acc)}.dots i.c{background:linear-gradient(90deg,var(--g1),var(--g2))}
-.stage{text-align:center;padding:22px 16px}
-.stage .ico{font-size:3.2rem;display:block;animation:bob 3s ease-in-out infinite}
-.stage h2{margin:6px 0 14px;font-size:1.45rem;letter-spacing:-.01em}
+
+/* Gurukul Temple Arch Stage */
+.stage{text-align:center;padding:18px 16px;touch-action:pan-y;user-select:none;border:3px solid var(--gold);border-radius:26px 26px 18px 18px;position:relative;overflow:hidden}
+.arch-top{font-size:.78rem;letter-spacing:3px;color:var(--gold);font-weight:800;border-bottom:1.5px dashed var(--line);padding-bottom:8px;margin-bottom:10px}
+
+/* Gurukul Banyan Scene with Guru & Shishya */
+.gurukul-scene{
+  background:linear-gradient(180deg,#e0f2fe 0%,#fef9c3 62%,#e7cfa0 62%,#d6b47a 100%);
+  border:2px solid var(--gold);border-radius:20px;padding:10px 8px 6px;margin:0 auto 12px;max-width:560px;position:relative;overflow:hidden
+}
+:root[data-theme="dark"] .gurukul-scene{
+  background:linear-gradient(180deg,#1e1b4b 0%,#451a03 62%,#291509 62%,#1c0e06 100%);
+}
+.banyan-svg{width:100%;max-width:440px;height:132px;display:block;margin:0 auto}
+.char-pair{display:flex;justify-content:space-around;align-items:flex-end;margin-top:-36px;position:relative;z-index:2;padding:0 12px}
+.char-box{display:flex;flex-direction:column;align-items:center;transition:transform .3s ease,filter .3s ease;opacity:.75;transform:scale(.96)}
+.char-box.active-speaker{opacity:1;transform:scale(1.04);filter:drop-shadow(0 6px 12px rgba(217,119,6,.35))}
+.char-svg{width:76px;height:76px}
+.speaking .char-box.active-speaker .char-svg{animation:charTalk .42s ease-in-out infinite alternate}
+@keyframes charTalk{0%{transform:translateY(0) rotate(-1.5deg)}100%{transform:translateY(-4px) rotate(1.5deg)}}
+.speaking .char-box.active-speaker .mouth{animation:mouthOpen .22s ease-in-out infinite alternate;transform-origin:50px 58px}
+@keyframes mouthOpen{0%{transform:scaleY(.35)}100%{transform:scaleY(1.3)}}
+.char-tag{font-size:.72rem;font-weight:800;background:var(--card);color:var(--acc);border:1px solid var(--gold);border-radius:999px;padding:1px 8px;margin-top:-2px}
+.topic-em{font-size:2.1rem;align-self:center;background:var(--card);border:2px solid var(--gold);border-radius:16px;padding:8px 12px;box-shadow:0 4px 10px rgba(0,0,0,.08)}
+
+.stage h2{margin:6px 0 10px;font-size:1.42rem;letter-spacing:-.01em}
+
+/* Dynamic Slide Visuals */
 .flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;margin-bottom:14px}
 .node{background:linear-gradient(135deg,var(--g1),var(--g2));color:#fff;border-radius:12px;padding:8px 13px;font-weight:700;font-size:.88rem;opacity:0;transform:translateY(10px) scale(.9);transition:all .5s cubic-bezier(.3,1.5,.5,1)}
-.arrow{color:var(--mut);opacity:0;transition:opacity .5s}
+.arrow{color:var(--gold);font-weight:800;opacity:0;transition:opacity .5s}
+.callout{background:linear-gradient(135deg,color-mix(in srgb,var(--g1) 14%,transparent),color-mix(in srgb,var(--teal) 14%,transparent));border:2px solid var(--gold);border-radius:16px;padding:12px 16px;font-weight:800;font-size:1.05rem;color:var(--ink);margin-bottom:14px;opacity:0;transform:scale(.95);transition:all .5s}
+.cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px;text-align:left}
+.cmp-box{background:var(--acc2);border:1.5px solid var(--line);border-radius:12px;padding:10px;font-size:.88rem;opacity:0;transform:translateY(8px);transition:all .5s}
+.cmp-box b{display:block;color:var(--acc);margin-bottom:3px}
 .on{opacity:1!important;transform:none!important}
+
+/* Palm-Leaf / Scroll Bullet Points */
 ul.pts{list-style:none;padding:0;margin:0 0 14px;text-align:left}
-ul.pts li{padding:10px 12px 10px 38px;margin-bottom:6px;position:relative;background:var(--acc2);border-radius:12px;opacity:0;transform:translateX(-14px);transition:all .5s}
-ul.pts li:before{content:"✦";position:absolute;left:12px;color:var(--acc)}
-.cap{background:var(--acc2);border-radius:14px;padding:12px;color:var(--mut);font-style:italic;text-align:left;line-height:1.65}
+ul.pts li{padding:10px 12px 10px 38px;margin-bottom:6px;position:relative;background:var(--acc2);border-radius:12px;opacity:0;transform:translateX(-14px);transition:all .5s;border-left:4px solid var(--gold)}
+ul.pts li:before{content:"🌿";position:absolute;left:10px;font-size:.95rem}
+
+.cap{background:var(--acc2);border-radius:14px;padding:12px;color:var(--mut);font-style:italic;text-align:left;line-height:1.65;user-select:text;border:1px solid var(--line)}
 .cap span.kw{transition:color .12s,background .12s;border-radius:5px;padding:0 2px}
 .cap span.kw.hi{background:var(--acc);color:#fff;font-style:normal;font-weight:700}
-.wave{display:none;gap:4px;justify-content:center;height:34px;align-items:center;margin:8px 0}
+.wave{display:none;gap:4px;justify-content:center;height:26px;align-items:center;margin:4px 0 8px}
 .wave i{width:5px;height:8px;border-radius:4px;background:linear-gradient(var(--g1),var(--g2))}
 .speaking .wave{display:flex}
 .speaking .wave i{animation:eq .9s ease-in-out infinite}
 .wave i:nth-child(2){animation-delay:.15s!important}.wave i:nth-child(3){animation-delay:.3s!important}.wave i:nth-child(4){animation-delay:.45s!important}.wave i:nth-child(5){animation-delay:.6s!important}
-@keyframes eq{50%{height:32px}}
-.listen .flow,.listen ul.pts{display:none}
-.listen .stage .ico{font-size:5rem}
+@keyframes eq{50%{height:24px}}
+.listen .gurukul-scene .banyan-svg,.listen .flow,.listen .callout,.listen .cmp-grid,.listen ul.pts{display:none}
+.listen .char-svg{width:96px;height:96px}
 .opt{display:block;width:100%;text-align:left;margin:6px 0;background:transparent;color:var(--ink);border:2px solid var(--line)}
 .opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,transparent)}
 .opt.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 15%,transparent)}
 .ctrl{position:sticky;bottom:0;padding:10px 0;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;background:linear-gradient(transparent,var(--bg) 25%);z-index:5}
 .seg{display:flex;background:var(--acc2);border-radius:14px;padding:4px;gap:4px;margin-bottom:12px}
-.seg button{flex:1;background:transparent;color:var(--acc);padding:9px;font-size:.9rem}
+.seg button{flex:1;background:transparent;color:var(--acc);padding:9px;font-size:.88rem}
 .seg button.sel{background:linear-gradient(90deg,var(--g1),var(--g2));color:#fff}
 .big{font-size:3rem;font-weight:800;text-align:center;margin:8px 0}
+.stats-bar{display:flex;gap:8px;justify-content:space-around;background:var(--acc2);border-radius:14px;padding:10px;margin-bottom:12px;text-align:center}
+.stats-bar div b{display:block;font-size:1.15rem;color:var(--acc)}
+.stats-bar div span{font-size:.78rem;color:var(--mut)}
 .lib-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px;border:1px solid var(--line);border-radius:14px;margin-bottom:8px;background:var(--acc2)}
 .lib-meta{min-width:0;flex:1}
 .lib-title{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lib-sub{font-size:.8rem;color:var(--mut)}
-.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:.75rem;font-weight:700;background:var(--acc2);color:var(--acc);margin-left:6px}
-dialog{border:1px solid var(--line);border-radius:22px;background:var(--bg);color:var(--ink);max-width:460px;width:calc(100% - 32px);padding:20px}
+dialog{border:2px solid var(--gold);border-radius:22px;background:var(--bg);color:var(--ink);max-width:460px;width:calc(100% - 32px);padding:20px}
 dialog::backdrop{background:rgba(0,0,0,.55)}
 dialog h3{margin-top:0}
 dialog li{margin-bottom:8px}
@@ -92,8 +145,9 @@ dialog li{margin-bottom:8px}
 <body>
 <main>
 <div class="top">
-  <div class="logo" id="homeBtn">🎬 LTM · LearnThroughMovies</div>
+  <div class="logo" id="homeBtn">🪔 Gurukul LTM</div>
   <div class="row">
+    <button type="button" class="ghost sm" id="themeBtn" title="Switch Theme">🌓</button>
     <button type="button" class="ghost sm" id="libBtn" data-t="lib">📚 Library</button>
     <button type="button" class="ghost sm" id="setBtn" data-t="ai">🔑 AI Key</button>
     <button type="button" class="ghost sm" id="inst" data-t="inst">📲 Install</button>
@@ -101,7 +155,7 @@ dialog li{margin-bottom:8px}
 </div>
 
 <section id="setup">
-  <div class="hero"><span class="em">📚</span><h1 data-t="h1">Turn your notes into a video lesson</h1><p class="sub" data-t="hsub">Animated slides, karaoke voice narration, and quiz checkpoints.</p></div>
+  <div class="hero"><span class="em">🪔</span><h1 data-t="h1">Gurukul Heritage Video Lessons</h1><p class="sub" data-t="hsub">Guru &amp; Shishya dialogue, Tanpura &amp; Tabla ambiance, karaoke voice, and quiz checkpoints.</p></div>
   <div class="card">
     <textarea id="notes" placeholder="Paste your notes here, or use the mic or upload…"></textarea>
     <div class="row" style="margin-top:10px">
@@ -112,42 +166,95 @@ dialog li{margin-bottom:8px}
       <button type="button" class="ghost sm hide" id="clrfiles">✕</button>
     </div>
     <div id="files" class="sub" style="margin:8px 0 0"></div>
-    <div class="lbl" data-t="langl">TEXT LANGUAGE</div><div class="row" id="langs"></div>
-    <div class="lbl" data-t="audiol">VOICE NARRATION LANGUAGE</div><div class="row" id="alangs"></div>
-    <div class="lbl" data-t="nslides">NUMBER OF SLIDES</div><div class="row" id="counts"></div>
-    <button type="button" id="go" style="width:100%;margin-top:16px;font-size:1.05rem" data-t="go">✨ Create explainer</button>
+    <div class="lbl" data-t="langl">LESSON LANGUAGE</div><div class="row" id="langs"></div>
+    <div class="lbl" data-t="audiol">VOICE LANGUAGE</div><div class="row" id="alangs"></div>
+    <div class="lbl" data-t="nslides">NUMBER OF SCENES</div><div class="row" id="counts"></div>
+    <button type="button" id="go" style="width:100%;margin-top:16px;font-size:1.05rem" data-t="go">🪔 Begin Gurukul Lesson</button>
     <div id="aiStatus" class="sub" style="margin-top:8px;font-size:.82rem;text-align:center"></div>
     <div id="err"></div>
   </div>
 </section>
 
-<section id="loading" class="hide card stage"><span class="ico">🪄</span><h2 id="ltxt" data-t="load">Reading your notes…</h2><p class="sub">Building your slides. This usually takes under a minute.</p></section>
+<section id="loading" class="hide card stage"><span class="ico">🪔</span><h2 id="ltxt" data-t="load">Preparing the Gurukul scroll…</h2><p class="sub">Crafting Guru &amp; Shishya dialogues and slides. Usually under a minute.</p></section>
 
 <section id="player" class="hide">
   <div class="seg">
     <button type="button" id="mWatch" class="sel" data-t="watch">🎬 Watch</button>
-    <button type="button" id="mMovie" data-t="movie">🍿 Movie (No Stops)</button>
+    <button type="button" id="mMovie" data-t="movie">🍿 Non-Stop</button>
     <button type="button" id="mListen" data-t="listen">🎧 Listen</button>
   </div>
   <div class="dots" id="dots"></div>
   <div class="card stage" id="stage">
+    <div class="arch-top">❖ GURUKUL HERITAGE STAGE ❖</div>
     <div class="sub" id="count"></div>
-    <span class="ico" id="ico"></span>
+
+    <div class="gurukul-scene">
+      <!-- Banyan Tree Backdrop -->
+      <svg class="banyan-svg" viewBox="0 0 440 132" aria-hidden="true">
+        <path d="M210 132 L214 68 L226 68 L230 132 Z" fill="#78350f"/>
+        <path d="M214 82 L175 56 M226 82 L265 56" stroke="#78350f" stroke-width="7" stroke-linecap="round"/>
+        <line x1="185" y1="62" x2="185" y2="96" stroke="#92400e" stroke-width="2"/>
+        <line x1="255" y1="62" x2="255" y2="96" stroke="#92400e" stroke-width="2"/>
+        <ellipse cx="220" cy="44" rx="88" ry="34" fill="#15803d"/>
+        <ellipse cx="170" cy="50" rx="52" ry="25" fill="#166534"/>
+        <ellipse cx="270" cy="50" rx="52" ry="25" fill="#166534"/>
+      </svg>
+
+      <div class="char-pair">
+        <!-- Guru Avatar -->
+        <div class="char-box active-speaker" id="guruBox">
+          <svg class="char-svg" viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="45" fill="#fef3c7" stroke="#ca8a04" stroke-width="2.5"/>
+            <path d="M20 92 C22 72, 78 72, 80 92 Z" fill="#ea580c"/>
+            <circle cx="50" cy="36" r="14" fill="#e2e8f0"/>
+            <ellipse cx="50" cy="46" rx="18" ry="20" fill="#d99b66"/>
+            <path d="M35 54 Q50 76 65 54 Q50 64 35 54 Z" fill="#f1f5f9"/>
+            <path d="M48 34 L50 28 L52 34 Z" fill="#dc2626"/>
+            <circle cx="43" cy="44" r="2.2" fill="#1e1b18"/><circle cx="57" cy="44" r="2.2" fill="#1e1b18"/>
+            <ellipse class="mouth" cx="50" cy="56" rx="4" ry="2.5" fill="#991b1b"/>
+          </svg>
+          <span class="char-tag" id="guruTag">Guru</span>
+        </div>
+
+        <div class="topic-em" id="ico">🪔</div>
+
+        <!-- Shishya Avatar -->
+        <div class="char-box" id="shishyaBox">
+          <svg class="char-svg" viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="45" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.5"/>
+            <path d="M22 92 C24 73, 76 73, 78 92 Z" fill="#0f766e"/>
+            <circle cx="50" cy="27" r="7" fill="#1e1b18"/>
+            <ellipse cx="50" cy="47" rx="17" ry="19" fill="#d99b66"/>
+            <path d="M48 35 L50 30 L52 35 Z" fill="#f59e0b"/>
+            <circle cx="43" cy="45" r="2.3" fill="#1e1b18"/><circle cx="57" cy="45" r="2.3" fill="#1e1b18"/>
+            <circle cx="43.8" cy="44.2" r="0.8" fill="#fff"/><circle cx="57.8" cy="44.2" r="0.8" fill="#fff"/>
+            <ellipse class="mouth" cx="50" cy="57" rx="3.8" ry="2.2" fill="#991b1b"/>
+          </svg>
+          <span class="char-tag" id="shishyaTag">Shishya</span>
+        </div>
+      </div>
+    </div>
+
     <h2 id="stitle"></h2>
     <div class="wave"><i></i><i></i><i></i><i></i><i></i></div>
-    <div class="flow" id="flow"></div>
+    <div id="visualBox"></div>
     <ul class="pts" id="pts"></ul>
     <div class="cap" id="cap"></div>
     <div class="sub" id="vn" style="margin:8px 0 0"></div>
   </div>
+
   <div class="card hide" id="quiz"><b id="qq"></b><div id="qo"></div><p id="qw" class="sub"></p></div>
+
   <div class="ctrl">
     <button type="button" class="ghost" id="prev">◀</button>
-    <button type="button" id="play" style="min-width:110px">▶ Play</button>
+    <button type="button" id="play" style="min-width:105px">▶ Play</button>
     <button type="button" class="ghost" id="next">▶▶</button>
     <button type="button" class="ghost" id="speed">1×</button>
     <button type="button" class="ghost" id="mute">🔊</button>
+    <button type="button" class="ghost" id="tanpuraBtn" title="Tanpura & Tabla Audio">🎶</button>
+    <button type="button" class="ghost" id="askBtn" title="Ask Guru">💬</button>
   </div>
+
   <div class="row" style="justify-content:center;margin-top:6px">
     <button type="button" class="ghost sm" id="saveLibBtn" data-t="savelib">💾 Save to Library</button>
     <button type="button" class="ghost sm offbtn" data-t="off">⬇️ Save HTML</button>
@@ -172,7 +279,7 @@ dialog li{margin-bottom:8px}
 
 <!-- Install Dialog -->
 <dialog id="dlg">
-  <h3>📲 Install on your phone</h3>
+  <h3>📲 Install Gurukul LTM</h3>
   <ol>
     <li><b>iPhone (Safari):</b> tap Share, then <b>Add to Home Screen</b>.</li>
     <li><b>Android (Chrome):</b> tap ⋮ menu, then <b>Install app</b> or <b>Add to Home screen</b>.</li>
@@ -183,7 +290,7 @@ dialog li{margin-bottom:8px}
 <!-- AI Settings Dialog -->
 <dialog id="aiDlg">
   <h3>🔑 Gemini AI Settings</h3>
-  <p class="sub">Add a free Gemini API key (stored only in your browser) to generate rich AI scripts, flowcharts, and quizzes directly on GitHub Pages.</p>
+  <p class="sub">Add a free Gemini API key (stored locally in your browser) to generate Guru &amp; Shishya dialogue lessons, diagrams, quizzes, and Q&amp;A on GitHub Pages.</p>
   <input type="password" id="apiKeyInput" placeholder="Paste Gemini API key (AIza...)" style="margin-bottom:10px">
   <div class="row">
     <button type="button" id="saveKey">Save Key</button>
@@ -195,9 +302,22 @@ dialog li{margin-bottom:8px}
 
 <!-- Saved Library Dialog -->
 <dialog id="libDlg">
-  <h3>📚 Saved Lessons Library</h3>
-  <div id="libList" style="max-height:55vh;overflow-y:auto;margin-bottom:12px"></div>
+  <h3>📚 Gurukul Library &amp; Progress</h3>
+  <div class="stats-bar" id="statsBar"></div>
+  <div id="libList" style="max-height:48vh;overflow-y:auto;margin-bottom:12px"></div>
   <div class="row"><button type="button" class="ghost" id="closeLib">Close</button></div>
+</dialog>
+
+<!-- Ask Guru Dialog -->
+<dialog id="askDlg">
+  <h3>💬 Ask the Guru</h3>
+  <p class="sub" id="askSlideTitle" style="font-weight:700"></p>
+  <input type="text" id="askInput" placeholder="Ask a question about this scene..." style="margin-bottom:10px">
+  <div class="row" style="margin-bottom:10px">
+    <button type="button" id="askSend">Ask</button>
+    <button type="button" class="ghost" id="closeAsk">Close</button>
+  </div>
+  <div id="askAns" class="cap hide" style="font-style:normal"></div>
 </dialog>
 
 <!-- Paste JSON Dialog -->
@@ -216,20 +336,20 @@ dialog li{margin-bottom:8px}
 </dialog>
 
 <script id="app">
-// Dynamic PWA Manifest + Service Worker for true offline standalone support
+// Dynamic PWA Manifest + Service Worker
 (function(){
   try{
     const base=location.origin+location.pathname.replace(/[^/]*$/,"");
-    const svgIcon="data:image/svg+xml,"+encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#7c3aed'/><stop offset='1' stop-color='#ec4899'/></linearGradient></defs><rect width='512' height='512' rx='112' fill='url(#g)'/><text x='256' y='330' font-size='240' text-anchor='middle'>🎬</text></svg>");
+    const svgIcon="data:image/svg+xml,"+encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#ea580c'/><stop offset='1' stop-color='#b45309'/></linearGradient></defs><rect width='512' height='512' rx='112' fill='url(#g)'/><text x='256' y='330' font-size='240' text-anchor='middle'>🪔</text></svg>");
     const manifest={
-      name:"LearnThroughMovies",
-      short_name:"LTM",
-      description:"Turn your notes into an animated video lesson",
+      name:"Gurukul LearnThroughMovies",
+      short_name:"Gurukul LTM",
+      description:"Turn your notes into a Gurukul Heritage video lesson",
       start_url:base,
       scope:base,
       display:"standalone",
-      background_color:"#f6f3ff",
-      theme_color:"#6d28d9",
+      background_color:"#fbf4e4",
+      theme_color:"#b45309",
       icons:[{src:svgIcon,sizes:"512x512",type:"image/svg+xml",purpose:"any maskable"}]
     };
     const link=document.getElementById("pwa-manifest");
@@ -237,7 +357,7 @@ dialog li{margin-bottom:8px}
       link.href="data:application/manifest+json,"+encodeURIComponent(JSON.stringify(manifest));
     }
     if("serviceWorker" in navigator&&location.protocol.startsWith("http")){
-      const swCode=`const C='ltm-v1';self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['./'])));self.skipWaiting()});self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(fetch(e.request).then(r=>{const cl=r.clone();caches.open(C).then(c=>c.put(e.request,cl));return r}).catch(()=>caches.match(e.request)))});`;
+      const swCode=`const C='gurukul-ltm-v1';self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['./'])));self.skipWaiting()});self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(fetch(e.request).then(r=>{const cl=r.clone();caches.open(C).then(c=>c.put(e.request,cl));return r}).catch(()=>caches.match(e.request)))});`;
       const swUrl=URL.createObjectURL(new Blob([swCode],{type:"application/javascript"}));
       navigator.serviceWorker.register(swUrl).catch(()=>{});
     }
@@ -253,22 +373,118 @@ const SRC="<!DOCTYPE html>\n"+cl.outerHTML;
 const OFFLINE=/*DATA*/null;
 const $=id=>document.getElementById(id);
 
-let texts=[],imgs=[],fileNames=[],scenes=[],allScenes=[],cur=0,playing=false,muted=false,timers=[],score=0,answered={},spokenDone=false,revealDone=false,mode="watch",N=10,rate=1,L="en",AL="same",CL="en",basic=false,speechGen=0,voices=[],wordSpans=[];
+let texts=[],imgs=[],fileNames=[],scenes=[],allScenes=[],cur=0,playing=false,muted=false,tanpuraOn=true,timers=[],score=0,answered={},spokenDone=false,revealDone=false,mode="watch",N=10,rate=1,L="en",AL="same",CL="en",basic=false,speechGen=0,voices=[],wordSpans=[];
 
 const show=(...ids)=>["setup","loading","player","end"].forEach(s=>$(s).classList.toggle("hide",!ids.includes(s)));
-const EM=["📘","💡","🧠","🔬","⚙️","📈","🧩","🎯","🌍","🚀","🔗","✅"];
+const EM=["🪔","🌿","📜","🧠","🔬","⚙️","📈","🧩","🎯","🌍","🚀","✅"];
 
 const T={
-  en:{h1:"Turn your notes into a video lesson",hsub:"Animated slides, karaoke voice narration, and quiz checkpoints.",go:"✨ Create explainer",nslides:"NUMBER OF SLIDES",langl:"SLIDE LANGUAGE",audiol:"VOICE LANGUAGE",up:"📎 Upload notes",imp:"📋 Paste AI JSON",mic:"🎤 Dictate",watch:"🎬 Watch",movie:"🍿 Movie",listen:"🎧 Listen",play:"▶ Play",pause:"⏸ Pause",replay2:"↺ Replay",slide:"Slide {a} of {b}",cp:"🧪 Checkpoint: ",ok:"Correct! ",no:"Not quite. ",inst:"📲 Install",lib:"📚 Library",ai:"🔑 AI Key",savelib:"💾 Save to Library",off:"⬇️ Save HTML",again:"↺ Watch again",revmiss:"🎯 Review Missed",expn:"📄 Study Notes",expc:"🗂️ Flashcards CSV",newn:"New notes",scsub:"Quiz score for this explainer.",donesub:"You completed the entire explainer.",ph:"Paste your notes here, or use the mic or upload…",nonotes:"Add some notes first.",load:"Reading your notes…",chip:"slides",novoice:"No Telugu voice found on this device. Install Telugu TTS in phone settings.",offok:"✓ Saved.",offno:"Couldn’t save file.",libsaved:"✓ Saved to Library!"},
-  te:{h1:"మీ నోట్స్‌ను వీడియో పాఠంగా మార్చండి",hsub:"యానిమేటెడ్ స్లైడ్‌లు, కరోకే వాయిస్, క్విజ్ చెక్‌పాయింట్లు.",go:"✨ వివరణ సృష్టించండి",nslides:"స్లైడ్ల సంఖ్య",langl:"స్లైడ్ భాష",audiol:"వాయిస్ భాష",up:"📎 నోట్స్ అప్‌లోడ్",imp:"📋 JSON పేస్ట్",mic:"🎤 మాట్లాడండి",watch:"🎬 చూడండి",movie:"🍿 మూవీ",listen:"🎧 వినండి",play:"▶ ప్లే",pause:"⏸ పాజ్",replay2:"↺ మళ్ళీ",slide:"స్లైడ్ {a} / {b}",cp:"🧪 చెక్‌పాయింట్: ",ok:"సరైనది! ",no:"సరిగ్గా లేదు. ",inst:"📲 ఇన్‌స్టాల్",lib:"📚 లైబ్రరీ",ai:"🔑 AI కీ",savelib:"💾 లైబ్రరీలో సేవ్",off:"⬇️ HTML సేవ్",again:"↺ మళ్ళీ చూడండి",revmiss:"🎯 తప్పులను చూడండి",expn:"📄 స్టడీ నోట్స్",expc:"🗂️ ఫ్లాష్‌కార్డ్స్ CSV",newn:"కొత్త నోట్స్",scsub:"ఈ వివరణకు క్విజ్ స్కోర్.",donesub:"మీరు మొత్తం వివరణను పూర్తి చేశారు.",ph:"మీ నోట్స్ ఇక్కడ పేస్ట్ చేయండి…",nonotes:"ముందు నోట్స్ జోడించండి.",load:"మీ నోట్స్ చదువుతున్నాం…",chip:"స్లైడ్లు",novoice:"ఈ పరికరంలో తెలుగు వాయిస్ కనిపించలేదు. ఫోన్ సెట్టింగ్స్‌లో తెలుగు TTS ఇన్‌స్టాల్ చేయండి.",offok:"✓ సేవ్ అయింది.",offno:"ఫైల్ సేవ్ చేయలేకపోయాం.",libsaved:"✓ లైబ్రరీలో సేవ్ అయింది!"}
+  en:{h1:"Gurukul Heritage Video Lessons",hsub:"Guru & Shishya dialogue, Tanpura & Tabla ambiance, karaoke voice, and quiz checkpoints.",go:"🪔 Begin Gurukul Lesson",nslides:"NUMBER OF SCENES",langl:"LESSON LANGUAGE",audiol:"VOICE LANGUAGE",up:"📎 Upload notes",imp:"📋 Paste AI JSON",mic:"🎤 Dictate",watch:"🎬 Watch",movie:"🍿 Non-Stop",listen:"🎧 Listen",play:"▶ Play",pause:"⏸ Pause",replay2:"↺ Replay",slide:"Scene {a} of {b}",cp:"🪔 Gurukul Question: ",ok:"Shabash! Correct! ",no:"Let's reflect. ",inst:"📲 Install",lib:"📚 Library",ai:"🔑 AI Key",savelib:"💾 Save to Library",off:"⬇️ Save HTML",again:"↺ Watch again",revmiss:"🎯 Review Missed",expn:"📄 Study Notes",expc:"🗂️ Flashcards CSV",newn:"New notes",scsub:"Quiz score for this Gurukul lesson.",donesub:"You completed the full Gurukul lesson.",ph:"Paste your notes here, or use the mic or upload…",nonotes:"Add some notes first.",load:"Preparing the Gurukul scroll…",chip:"scenes",novoice:"No Telugu voice found on this device. Install Telugu TTS in phone settings.",offok:"✓ Saved.",offno:"Couldn’t save file.",libsaved:"✓ Saved to Library!",guru:"Guru",shishya:"Shishya"},
+  te:{h1:"గురుకుల వారసత్వ వీడియో పాఠాలు",hsub:"గురు-శిష్య సంభాషణ, తంబురా & తబలా శబ్దాలు, కరోకే వాయిస్, క్విజ్‌లు.",go:"🪔 గురుకుల పాఠం ప్రారంభించండి",nslides:"సీన్ల సంఖ్య",langl:"పాఠం భాష",audiol:"వాయిస్ భాష",up:"📎 నోట్స్ అప్‌లోడ్",imp:"📋 JSON పేస్ట్",mic:"🎤 మాట్లాడండి",watch:"🎬 చూడండి",movie:"🍿 నాన్-స్టాప్",listen:"🎧 వినండి",play:"▶ ప్లే",pause:"⏸ పాజ్",replay2:"↺ మళ్ళీ",slide:"సీన్ {a} / {b}",cp:"🪔 గురుకుల ప్రశ్న: ",ok:"శభాష్! సరైనది! ",no:"మళ్ళీ ఆలోచిద్దాం. ",inst:"📲 ఇన్‌స్టాల్",lib:"📚 లైబ్రరీ",ai:"🔑 AI కీ",savelib:"💾 లైబ్రరీలో సేవ్",off:"⬇️ HTML సేవ్",again:"↺ మళ్ళీ చూడండి",revmiss:"🎯 తప్పులను చూడండి",expn:"📄 స్టడీ నోట్స్",expc:"🗂️ ఫ్లాష్‌కార్డ్స్ CSV",newn:"కొత్త నోట్స్",scsub:"ఈ పాఠం క్విజ్ స్కోర్.",donesub:"మీరు మొత్తం పాఠాన్ని పూర్తి చేశారు.",ph:"మీ నోట్స్ ఇక్కడ పేస్ట్ చేయండి…",nonotes:"ముందు నోట్స్ జోడించండి.",load:"గురుకుల పాఠం సిద్ధమవుతోంది…",chip:"సీన్లు",novoice:"ఈ పరికరంలో తెలుగు వాయిస్ కనిపించలేదు. ఫోన్ సెట్టింగ్స్‌లో తెలుగు TTS ఇన్‌స్టాల్ చేయండి.",offok:"✓ సేవ్ అయింది.",offno:"ఫైల్ సేవ్ చేయలేకపోయాం.",libsaved:"✓ లైబ్రరీలో సేవ్ అయింది!",guru:"గురువు",shishya:"శిష్యుడు"}
 };
 const t=k=>(T[L]&&T[L][k])||T.en[k];
+
+// Web Audio API: Gentle Sa-Pa Tanpura Drone + Tabla / Chime Cues
+let audioCtx=null,droneNodes=null;
+function ensureAudio(){
+  if(!audioCtx)audioCtx=new(window.AudioContext||window.webkitAudioContext)();
+  if(audioCtx.state==="suspended")audioCtx.resume();
+  return audioCtx;
+}
+function startTanpura(){
+  if(!tanpuraOn||muted||droneNodes)return;
+  try{
+    const ctx=ensureAudio();
+    const master=ctx.createGain();
+    master.gain.setValueAtTime(0.035,ctx.currentTime);
+    master.connect(ctx.destination);
+    // Sa (130.81Hz) + Pa (196.00Hz) + higher Sa (261.63Hz)
+    const freqs=[130.81,196.00,261.63];
+    const oscs=freqs.map((f,idx)=>{
+      const o=ctx.createOscillator();
+      const g=ctx.createGain();
+      o.type="sine";
+      o.frequency.setValueAtTime(f,ctx.currentTime);
+      g.gain.setValueAtTime(idx===1?0.55:0.7,ctx.currentTime);
+      o.connect(g);g.connect(master);
+      o.start();
+      return o;
+    });
+    droneNodes={oscs,master};
+  }catch(e){}
+}
+function stopTanpura(){
+  if(!droneNodes)return;
+  try{droneNodes.oscs.forEach(o=>o.stop());droneNodes.master.disconnect()}catch(e){}
+  droneNodes=null;
+}
+function playCue(type){
+  if(!tanpuraOn||muted)return;
+  try{
+    const ctx=ensureAudio(),now=ctx.currentTime;
+    if(type==="tabla"){
+      const o=ctx.createOscillator(),g=ctx.createGain();
+      o.type="triangle";o.frequency.setValueAtTime(190,now);o.frequency.exponentialRampToValueAtTime(108,now+0.18);
+      g.gain.setValueAtTime(0.2,now);g.gain.exponentialRampToValueAtTime(0.001,now+0.22);
+      o.connect(g);g.connect(ctx.destination);o.start(now);o.stop(now+0.23);
+    }else if(type==="chime"){
+      [261.63,392.00,523.25].forEach((f,i)=>{
+        const o=ctx.createOscillator(),g=ctx.createGain();
+        o.type="sine";o.frequency.setValueAtTime(f,now+i*0.07);
+        g.gain.setValueAtTime(0.14,now+i*0.07);g.gain.exponentialRampToValueAtTime(0.001,now+i*0.07+0.45);
+        o.connect(g);g.connect(ctx.destination);o.start(now+i*0.07);o.stop(now+i*0.07+0.46);
+      });
+    }else if(type==="wrong"){
+      const o=ctx.createOscillator(),g=ctx.createGain();
+      o.type="sawtooth";o.frequency.setValueAtTime(150,now);o.frequency.linearRampToValueAtTime(115,now+0.22);
+      g.gain.setValueAtTime(0.09,now);g.gain.exponentialRampToValueAtTime(0.001,now+0.24);
+      o.connect(g);g.connect(ctx.destination);o.start(now);o.stop(now+0.25);
+    }
+  }catch(e){}
+}
+$("tanpuraBtn").onclick=()=>{
+  tanpuraOn=!tanpuraOn;
+  $("tanpuraBtn").textContent=tanpuraOn?"🎶":"🔇";
+  if(tanpuraOn&&playing)startTanpura();
+  else stopTanpura();
+};
+
+// Theme Switcher
+(function(){
+  const savedTheme=localStorage.getItem("ltm_theme")||"auto";
+  if(savedTheme!=="auto")document.documentElement.dataset.theme=savedTheme;
+  $("themeBtn").onclick=()=>{
+    const curT=document.documentElement.dataset.theme||"auto";
+    const next=curT==="auto"?"dark":(curT==="dark"?"light":"auto");
+    if(next==="auto")delete document.documentElement.dataset.theme;
+    else document.documentElement.dataset.theme=next;
+    localStorage.setItem("ltm_theme",next);
+    $("themeBtn").textContent=next==="dark"?"🌙":(next==="light"?"☀️":"🌓");
+  };
+  $("themeBtn").textContent=savedTheme==="dark"?"🌙":(savedTheme==="light"?"☀️":"🌓");
+})();
+
+// Study Stats & Streak
+function getStats(){try{return JSON.parse(localStorage.getItem("ltm_stats")||'{"slides":0,"streak":0,"lastDay":""}')}catch(e){return{slides:0,streak:0,lastDay:""}}}
+function recordSlideView(){
+  try{
+    const st=getStats();
+    const today=new Date().toISOString().slice(0,10);
+    const yesterday=new Date(Date.now()-86400000).toISOString().slice(0,10);
+    st.slides=(st.slides||0)+1;
+    if(st.lastDay!==today){
+      st.streak=(st.lastDay===yesterday)?(st.streak||0)+1:1;
+      st.lastDay=today;
+    }
+    localStorage.setItem("ltm_stats",JSON.stringify(st));
+  }catch(e){}
+}
 
 function getApiKey(){try{return localStorage.getItem("ltm_gemini_key")||""}catch(e){return""}}
 function updateAiStatus(){
   const k=getApiKey();
   const hasClaude=typeof claude!=="undefined";
-  $("aiStatus").textContent=hasClaude?"✨ Built-in AI active":(k?"✨ Gemini AI active (using your saved key)":"ℹ️ Basic mode active — add a free Gemini API key or Paste AI JSON for full AI lessons");
+  $("aiStatus").textContent=hasClaude?"✨ Built-in AI active":(k?"✨ Gemini 3.5 Flash-Lite active (Gurukul Guru-Shishya Mode)":"ℹ️ Basic mode active — add a free Gemini API key or Paste AI JSON for full Guru & Shishya lessons");
 }
 
 function loadVoices(){if("speechSynthesis" in window)voices=speechSynthesis.getVoices()||[]}
@@ -290,16 +506,17 @@ function buildChips(){
     $("langs").appendChild(b);
   });
   $("alangs").textContent="";
-  [["same","Match Slide"],["en","English Voice"],["te","తెలుగు వాయిస్"]].forEach(([c,n])=>{
+  [["same","Match Lesson"],["en","English Voice"],["te","తెలుగు వాయిస్"]].forEach(([c,n])=>{
     const b=document.createElement("button");b.type="button";b.className="chip"+(c===AL?" sel":"");
-    b.textContent=n;
-    b.onclick=()=>{AL=c;buildChips()};
+    b.textContent=n;b.onclick=()=>{AL=c;buildChips()};
     $("alangs").appendChild(b);
   });
 }
 function applyLang(){
   document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));
   $("notes").placeholder=t("ph");
+  $("guruTag").textContent=t("guru");
+  $("shishyaTag").textContent=t("shishya");
   document.documentElement.lang=L;
   buildChips();
   updateAiStatus();
@@ -384,8 +601,8 @@ $("closeJson").onclick=()=>$("jsonDlg").close();
 $("copyPromptBtn").onclick=async()=>{
   const notes=$("notes").value.trim()||"[PASTE YOUR NOTES HERE]";
   const lang=L==="te"?"Telugu (తెలుగు)":"English";
-  const p=`Turn these notes into a ${N}-slide video-explainer JSON. Return ONLY valid JSON (no markdown):
-{"title":"Lesson Title","scenes":[{"emoji":"📘","title":"Slide Title","narration":"3-4 friendly spoken sentences.","flow":["Step 1","Step 2","Step 3"],"points":["Bullet 1","Bullet 2","Bullet 3"],"quiz":{"q":"Question?","options":["A","B","C","D"],"answer":0,"why":"Short explanation"}}]}
+  const p=`Turn these notes into a ${N}-scene Gurukul Heritage lesson JSON featuring a wise Guru and curious Shishya. Return ONLY valid JSON (no markdown):
+{"title":"Lesson Title","scenes":[{"emoji":"🪔","title":"Scene Title","layout":"flow","callout":"","shishyaQ":"A short curious question from Shishya","narration":"3-4 warm explanatory sentences from Guru answering and teaching the concept.","flow":["Step 1","Step 2","Step 3"],"points":["Bullet 1","Bullet 2","Bullet 3"],"quiz":{"q":"Question?","options":["A","B","C","D"],"answer":0,"why":"Short explanation"}}]}
 Write ALL text in ${lang}.\n\nNOTES:\n${notes}`;
   try{await navigator.clipboard.writeText(p);$("copyPromptBtn").textContent="✓ Prompt Copied!"}catch(e){$("jsonErr").textContent="Clipboard blocked."}
 };
@@ -403,12 +620,14 @@ $("loadJsonBtn").onclick=()=>{
 function getLibrary(){try{return JSON.parse(localStorage.getItem("ltm_library")||"[]")}catch(e){return[]}}
 function setLibrary(arr){try{localStorage.setItem("ltm_library",JSON.stringify(arr.slice(0,25)))}catch(e){}}
 function renderLibrary(){
+  const st=getStats();
+  $("statsBar").innerHTML=`<div><b>🔥 ${st.streak||0}</b><span>Day Streak</span></div><div><b>🪔 ${st.slides||0}</b><span>Scenes Studied</span></div><div><b>📚 ${getLibrary().length}</b><span>Saved Lessons</span></div>`;
   const list=getLibrary(),box=$("libList");box.textContent="";
   if(!list.length){box.innerHTML='<p class="sub">No saved lessons yet. Create a lesson and tap <b>💾 Save to Library</b>.</p>';return}
   list.forEach((item,idx)=>{
     const row=document.createElement("div");row.className="lib-item";
     const meta=document.createElement("div");meta.className="lib-meta";
-    meta.innerHTML=`<div class="lib-title">${item.title||"Untitled Lesson"}</div><div class="lib-sub">${item.scenes.length} slides · ${item.date||""}</div>`;
+    meta.innerHTML=`<div class="lib-title">${item.title||"Untitled Lesson"}</div><div class="lib-sub">${item.scenes.length} scenes · ${item.date||""}</div>`;
     const acts=document.createElement("div");acts.className="row";
     const openB=document.createElement("button");openB.type="button";openB.className="sm";openB.textContent="Open";
     openB.onclick=()=>{$("libDlg").close();loadDeck(item)};
@@ -426,18 +645,107 @@ $("saveLibBtn").onclick=()=>{
   document.querySelectorAll(".offmsg").forEach(m=>m.textContent=t("libsaved"));
 };
 
-// Dictation
+// Ask Guru Tutor
+$("askBtn").onclick=()=>{
+  const s=scenes[cur];
+  if(!s)return;
+  if(playing){clear();playing=false;$("play").textContent=t("play")}
+  $("askSlideTitle").textContent="Scene "+(cur+1)+": "+s.title;
+  $("askInput").value="";
+  $("askAns").classList.add("hide");
+  $("askAns").textContent="";
+  $("askDlg").showModal();
+};
+$("closeAsk").onclick=()=>$("askDlg").close();
+$("askSend").onclick=async()=>{
+  const q=$("askInput").value.trim();
+  if(!q)return;
+  const s=scenes[cur];
+  const ansBox=$("askAns");
+  ansBox.classList.remove("hide");
+  ansBox.textContent="Guru is reflecting…";
+  const apiKey=getApiKey();
+  const context=`Scene Title: ${s.title}\nNarration: ${s.narration}\nPoints: ${(s.points||[]).join("; ")}`;
+  try{
+    if(typeof claude!=="undefined"){
+      const sample=await claude.use("sample");
+      if(sample){
+        const r=await sample.json(`Answer the Shishya's question like a wise, warm Guru in 2-3 clear sentences based on this scene. Return JSON {"answer":string}.\nSCENE:\n${context}\nQUESTION: ${q}`);
+        ansBox.textContent=r.answer||s.narration;
+        return;
+      }
+    }
+    if(apiKey){
+      const res=await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key="+encodeURIComponent(apiKey),{
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({contents:[{parts:[{text:`You are a wise, warm Gurukul Guru teaching a Shishya. Answer the question in 2-3 clear sentences based on this scene.\n\nSCENE:\n${context}\n\nQUESTION: ${q}`}]}]})
+      });
+      if(!res.ok)throw new Error("API error "+res.status);
+      const data=await res.json();
+      ansBox.textContent=data.candidates?.[0]?.content?.parts?.[0]?.text||s.narration;
+      return;
+    }
+    const qWords=q.toLowerCase().split(/\W+/).filter(w=>w.length>3);
+    const pool=[s.narration,...(s.points||[]),s.quiz?.why||""].filter(Boolean);
+    const best=pool.sort((a,b)=>{
+      const sa=qWords.filter(w=>a.toLowerCase().includes(w)).length;
+      const sb=qWords.filter(w=>b.toLowerCase().includes(w)).length;
+      return sb-sa;
+    })[0];
+    ansBox.textContent=(best||s.narration)+" (Tip: Add a free Gemini API key in 🔑 AI Key for custom Guru answers.)";
+  }catch(e){
+    ansBox.textContent="Couldn't fetch answer: "+e.message;
+  }
+};
+
+// Native Web SpeechRecognition + Claude Dictation
 (async()=>{
   try{
-    if(typeof claude==="undefined")return;
-    const d=await claude.use("dictation");
-    if(d){
-      $("mic").classList.remove("hide");let on=false;
-      d.onFinal(({text})=>{$("notes").value+=($("notes").value?" ":"")+text});
-      d.onState(({state})=>{on=state==="listening";$("mic").textContent=on?"⏹":t("mic")});
-      $("mic").onclick=()=>{on?d.stop():d.start().catch(()=>{})};
+    if(typeof claude!=="undefined"){
+      const d=await claude.use("dictation");
+      if(d){
+        $("mic").classList.remove("hide");let on=false;
+        d.onFinal(({text})=>{$("notes").value+=($("notes").value?" ":"")+text});
+        d.onState(({state})=>{on=state==="listening";$("mic").textContent=on?"⏹ Stop":t("mic")});
+        $("mic").onclick=()=>{on?d.stop():d.start().catch(()=>{})};
+        return;
+      }
     }
   }catch(e){}
+
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!SR)return;
+  $("mic").classList.remove("hide");
+  let rec=null,listening=false;
+  $("mic").onclick=()=>{
+    if(listening){
+      listening=false;
+      try{rec.stop()}catch(e){}
+      $("mic").textContent=t("mic");
+      return;
+    }
+    rec=new SR();
+    rec.lang=L==="te"?"te-IN":"en-US";
+    rec.continuous=true;
+    rec.interimResults=false;
+    rec.onstart=()=>{listening=true;$("mic").textContent="⏹ Stop"};
+    rec.onresult=e=>{
+      let chunk="";
+      for(let i=e.resultIndex;i<e.results.length;i++){
+        if(e.results[i].isFinal)chunk+=e.results[i][0].transcript+" ";
+      }
+      if(chunk.trim())$("notes").value+=($("notes").value?" ":"")+chunk.trim();
+    };
+    rec.onerror=e=>{
+      if(e.error==="not-allowed"){$("err").textContent="Microphone permission blocked.";listening=false;$("mic").textContent=t("mic")}
+    };
+    rec.onend=()=>{
+      if(listening){try{rec.start()}catch(e){listening=false;$("mic").textContent=t("mic")}}
+      else{$("mic").textContent=t("mic")}
+    };
+    try{rec.start()}catch(e){$("err").textContent="Could not start microphone."}
+  };
 })();
 
 // Basic Fallback Generator
@@ -462,27 +770,34 @@ function basicScenes(txt,n){
     const opts=shuf(shuf(pool.filter(w=>w.toLowerCase()!==ans.toLowerCase())).slice(0,3).concat(ans));
     const ok=ans&&opts.length>=3;
     const blanked=ans?qs.x.replace(new RegExp("(?<![\\p{L}\\p{M}])"+escReg(ans)+"(?![\\p{L}\\p{M}])","u"),"_____"):qs.x;
+    const hasEq=/[=+\-*/^]/.test(qs.x);
     return{
-      emoji:EM[i%EM.length],title:c[0].h||c[0].x.split(/\s+/).slice(0,6).join(" "),
-      narration:c.slice(0,4).map(o=>o.x).join(" "),flow:pts.map(q=>q.split(/\s+/).slice(0,2).join(" ")),points:pts,
-      quiz:ok?{q:blanked,options:opts,answer:opts.indexOf(ans),why:qs.x}:{q:"Ready to move on?",options:["Yes","Review again"],answer:0,why:""}
+      emoji:EM[i%EM.length],
+      title:c[0].h||c[0].x.split(/\s+/).slice(0,6).join(" "),
+      layout:hasEq?"formula":"flow",
+      callout:hasEq?short(qs.x):"",
+      shishyaQ:"Guru, what should we understand about "+short(c[0].x)+"?",
+      narration:c.slice(0,4).map(o=>o.x).join(" "),
+      flow:pts.map(q=>q.split(/\s+/).slice(0,2).join(" ")),
+      points:pts,
+      quiz:ok?{q:blanked,options:opts,answer:opts.indexOf(ans),why:qs.x}:{q:"Ready for the next teaching?",options:["Yes, continue","Review again"],answer:0,why:""}
     };
   });
 }
 function basicMode(notes){
   const r=basicScenes(notes,N);if(!r.length)return false;
-  allScenes=scenes=r;basic=true;CL=/[\u0C00-\u0C7F]/.test(notes)?"te":L;document.title="LTM-LearnThroughMovies";start();return true;
+  allScenes=scenes=r;basic=true;CL=/[\u0C00-\u0C7F]/.test(notes)?"te":L;document.title="Gurukul LTM";start();return true;
 }
 
-// Gemini Direct API Caller
+// Gemini 3.5 Flash-Lite API Caller (Gurukul Guru & Shishya Dialogue)
 async function generateWithGemini(apiKey,notes,numSlides,lang){
-  const prompt=`You turn student notes into a video-explainer script. Use ONLY the notes provided. Return ONLY valid JSON (no markdown fences):
-{"title":"Lesson Title","scenes":[{"emoji":"📘","title":"Slide Title","narration":"3-4 friendly spoken sentences","flow":["Step 1","Step 2","Step 3"],"points":["Bullet 1","Bullet 2","Bullet 3"],"quiz":{"q":"Question?","options":["Option 1","Option 2","Option 3","Option 4"],"answer":0,"why":"Explanation"}}]}
-Create exactly ${numSlides} slides covering ALL of the notes in order. Write ALL text in ${lang}.
+  const prompt=`You turn student notes into a Gurukul Heritage video lesson with a wise Guru and a curious Shishya (student). Use ONLY the notes provided. Return ONLY valid JSON (no markdown fences):
+{"title":"Lesson Title","scenes":[{"emoji":"🪔","title":"Scene Title","layout":"flow | compare | formula","callout":"Key formula or rule if layout is formula, else empty string","shishyaQ":"Short question from Shishya","narration":"3-4 warm explanatory sentences from Guru","flow":["Step 1","Step 2","Step 3"],"points":["Bullet 1","Bullet 2","Bullet 3"],"quiz":{"q":"Question?","options":["Option 1","Option 2","Option 3","Option 4"],"answer":0,"why":"Explanation"}}]}
+Create exactly ${numSlides} scenes covering ALL of the notes in order. Vary "layout" naturally ("flow" for steps, "compare" for contrasts, "formula" for equations/rules). Write ALL text in ${lang}.
 
 NOTES:
 ${notes}`;
-  const res=await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key="+encodeURIComponent(apiKey),{
+  const res=await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key="+encodeURIComponent(apiKey),{
     method:"POST",
     headers:{"Content-Type":"application/json"},
     body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:"application/json"}})
@@ -510,7 +825,7 @@ $("go").onclick=async()=>{
       const valid=(r.scenes||[]).filter(x=>x&&x.title&&x.quiz&&Array.isArray(x.quiz.options)&&x.quiz.options.length);
       if(!valid.length)throw new Error("Empty response from Gemini.");
       allScenes=scenes=valid;
-      document.title=r.title||"Explainer";
+      document.title=r.title||"Gurukul Lesson";
       start();
       return;
     }
@@ -526,10 +841,10 @@ $("go").onclick=async()=>{
     for(let a=0;a<N;a+=per){
       const b=Math.min(N,a+per);
       $("ltxt").textContent=t("load")+" ("+(a+1)+"–"+b+" / "+N+")";
-      const prompt=`You turn student notes into a video-explainer script. Use ONLY the notes provided (and any attached images of notes). Return ONLY JSON, no markdown:
-{"title":string,"scenes":[{"emoji":one emoji,"title":string,"narration":string (3-4 friendly sentences),"flow":[3-5 short labels showing order or relationship],"points":[3-5 short bullet phrases],"quiz":{"q":string,"options":[4 strings],"answer":0-3 index,"why":string}}]}
-The full explainer has exactly ${N} slides that cover ALL of the notes in order, start to finish. Write ONLY slides ${a+1} to ${b} now (${b-a} slides).
-${all.length?"Slides already made (do not repeat): "+all.map(x=>x.title).join("; "):""}
+      const prompt=`You turn student notes into a Gurukul Heritage lesson with a wise Guru and curious Shishya. Use ONLY the notes provided (and any attached images). Return ONLY JSON, no markdown:
+{"title":string,"scenes":[{"emoji":one emoji,"title":string,"layout":"flow | compare | formula","callout":string,"shishyaQ":string,"narration":string (3-4 warm Guru sentences),"flow":[3-5 short labels],"points":[3-5 short bullet phrases],"quiz":{"q":string,"options":[4 strings],"answer":0-3 index,"why":string}}]}
+The full lesson has exactly ${N} scenes covering ALL notes in order. Write ONLY scenes ${a+1} to ${b} now (${b-a} scenes).
+${all.length?"Scenes already made (do not repeat): "+all.map(x=>x.title).join("; "):""}
 Write ALL text in ${lang}.
 
 NOTES:
@@ -539,9 +854,9 @@ ${notes||"(see attached images)"}`;
       if(!title)title=r.title||"";
       (r.scenes||[]).filter(x=>x&&x.title&&x.quiz&&Array.isArray(x.quiz.options)&&x.quiz.options.length).forEach(x=>all.push(x));
     }
-    if(!all.length)throw new Error("Couldn’t build slides from those notes.");
+    if(!all.length)throw new Error("Couldn’t build scenes from those notes.");
     allScenes=scenes=all;
-    document.title=title||"Explainer";
+    document.title=title||"Gurukul Lesson";
     start();
   }catch(e){
     if(notes&&basicMode(notes))return;
@@ -554,7 +869,7 @@ function loadDeck(obj){
   allScenes=scenes=obj.scenes;
   CL=obj.lang||L;
   basic=false;
-  document.title=obj.title||"Explainer";
+  document.title=obj.title||"Gurukul Lesson";
   start();
 }
 
@@ -576,8 +891,14 @@ function stopSpeech(){
   try{speechSynthesis.cancel()}catch(e){}
   $("stage").classList.remove("speaking");
   wordSpans.forEach(s=>s.classList.remove("hi"));
+  stopTanpura();
 }
 function clear(){timers.forEach(t=>clearTimeout(t));timers=[];stopSpeech()}
+
+function setSpeaker(role){
+  $("guruBox").classList.toggle("active-speaker",role==="guru");
+  $("shishyaBox").classList.toggle("active-speaker",role==="shishya");
+}
 
 function renderCaption(text){
   const cap=$("cap");cap.textContent="";wordSpans=[];
@@ -600,33 +921,73 @@ function renderCaption(text){
   });
 }
 
+function renderVisuals(s){
+  const vb=$("visualBox");vb.textContent="";
+  if(s.layout==="formula"&&s.callout){
+    const c=document.createElement("div");c.className="callout anim-el";c.textContent=s.callout;
+    vb.appendChild(c);
+  }else if(s.layout==="compare"&&(s.flow||[]).length>=2){
+    const g=document.createElement("div");g.className="cmp-grid";
+    (s.flow||[]).slice(0,4).forEach((item,k)=>{
+      const box=document.createElement("div");box.className="cmp-box anim-el";
+      const parts=item.split(":");
+      if(parts.length>1){
+        box.innerHTML=`<b>${parts[0].trim()}</b>${parts.slice(1).join(":").trim()}`;
+      }else{
+        box.innerHTML=`<b>Aspect ${k+1}</b>${item}`;
+      }
+      g.appendChild(box);
+    });
+    vb.appendChild(g);
+  }else{
+    const fl=document.createElement("div");fl.className="flow";
+    (s.flow||[]).forEach((txt,k)=>{
+      if(k){const a=document.createElement("span");a.className="arrow anim-el";a.textContent="➔";fl.appendChild(a)}
+      const n=document.createElement("span");n.className="node anim-el";n.textContent=txt;fl.appendChild(n);
+    });
+    vb.appendChild(fl);
+  }
+}
+
 function load(i){
   clear();cur=i;playing=false;spokenDone=false;revealDone=false;
+  setSpeaker("guru");
   const s=scenes[i];
   [...$("dots").children].forEach((d,k)=>{d.className=k<i?"d":k===i?"c":""});
   $("count").textContent=(basic?"Basic · ":"")+t("slide").replace("{a}",i+1).replace("{b}",scenes.length);
   $("ico").textContent=s.emoji||EM[i%EM.length];
   $("stitle").textContent=s.title;
-  renderCaption(s.narration||"");
-  const fl=$("flow");fl.textContent="";
-  (s.flow||[]).forEach((txt,k)=>{
-    if(k){const a=document.createElement("span");a.className="arrow";a.textContent="→";fl.appendChild(a)}
-    const n=document.createElement("span");n.className="node";n.textContent=txt;fl.appendChild(n);
-  });
+  renderVisuals(s);
+  const fullCap=(s.shishyaQ?`${t("shishya")}: "${s.shishyaQ}" — `:"")+`${t("guru")}: `+(s.narration||"");
+  renderCaption(fullCap);
   const ul=$("pts");ul.textContent="";
-  (s.points||[]).forEach(txt=>{const li=document.createElement("li");li.textContent=txt;ul.appendChild(li)});
+  (s.points||[]).forEach(txt=>{const li=document.createElement("li");li.className="anim-el";li.textContent=txt;ul.appendChild(li)});
   $("quiz").classList.add("hide");
   $("play").textContent=t("play");
   $("prev").disabled=i===0;
 }
 
+// Swipe gestures on stage
+(function(){
+  let sx=0,sy=0;
+  $("stage").addEventListener("touchstart",e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+  $("stage").addEventListener("touchend",e=>{
+    const dx=e.changedTouches[0].clientX-sx;
+    const dy=e.changedTouches[0].clientY-sy;
+    if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.5){
+      if(dx<0&&cur<scenes.length-1){const w=playing;playCue("tabla");load(cur+1);if(w)play()}
+      else if(dx>0&&cur>0){const w=playing;playCue("tabla");load(cur-1);if(w)play()}
+    }
+  },{passive:true});
+})();
+
 function effectiveVoiceLang(){return AL==="same"?CL:AL}
 
-function say(text,done,trackKaraoke){
-  const gen=++speechGen;
-  const fallbackMs=Math.max(2500,(text||"").split(/\s+/).length*380/rate);
+function speakLine(text,role,pitch,done,trackKaraoke){
+  const gen=speechGen;
+  setSpeaker(role);
+  const fallbackMs=Math.max(2000,(text||"").split(/\s+/).length*380/rate);
   if(muted||!("speechSynthesis" in window)||!text){
-    // Simulated karaoke highlight when muted
     if(trackKaraoke&&wordSpans.length){
       const wStep=fallbackMs/wordSpans.length;
       wordSpans.forEach((sp,idx)=>{
@@ -637,13 +998,14 @@ function say(text,done,trackKaraoke){
         },wStep*idx));
       });
     }
-    timers.push(setTimeout(()=>{if(gen===speechGen){wordSpans.forEach(w=>w.classList.remove("hi"));done()}},fallbackMs));
+    timers.push(setTimeout(()=>{if(gen===speechGen)done()},fallbackMs));
     return;
   }
   loadVoices();
   const vLang=effectiveVoiceLang();
   const u=new SpeechSynthesisUtterance(text);
   u.rate=rate;
+  u.pitch=pitch||1;
   u.lang=vLang==="te"?"te-IN":"en-US";
   const vv=voices.find(v=>v.lang.toLowerCase().replace("_","-").startsWith(vLang));
   if(vv)u.voice=vv;
@@ -662,7 +1024,6 @@ function say(text,done,trackKaraoke){
   u.onend=u.onerror=()=>{
     if(gen!==speechGen)return;
     $("stage").classList.remove("speaking");
-    wordSpans.forEach(w=>w.classList.remove("hi"));
     done();
   };
   speechSynthesis.speak(u);
@@ -670,31 +1031,51 @@ function say(text,done,trackKaraoke){
 
 function play(){
   const s=scenes[cur];playing=true;$("play").textContent=t("pause");
-  const els=[...document.querySelectorAll("#flow .node, #flow .arrow, #pts li")];
+  speechGen++;
+  playCue("tabla");
+  startTanpura();
+  recordSlideView();
+  const els=[...document.querySelectorAll("#stage .anim-el")];
   els.forEach(e=>e.classList.remove("on"));
   const listen=mode==="listen";
   const movie=mode==="movie";
   const pts=(s.points||[]).join(". ");
-  const text=listen?(s.title+". "+(s.narration||"")+" Key points. "+pts+"."):(s.narration||"");
+  const guruFull=listen?(s.title+". "+(s.narration||"")+" Key points. "+pts+"."):(s.narration||"");
   const dur=Math.max(5000,(s.narration||"").split(/\s+/).length*380/rate);
   const step=dur/(els.length+1);
   els.forEach((e,k)=>timers.push(setTimeout(()=>e.classList.add("on"),step*(k+1))));
-  if(listen||movie){
-    say(text,()=>{
+
+  const finishSpeech=()=>{
+    wordSpans.forEach(w=>w.classList.remove("hi"));
+    if(listen||movie){
       if(!playing)return;
       if(cur>=scenes.length-1)finish();
       else{load(cur+1);play()}
-    },!listen);
-    return;
+    }else{
+      spokenDone=true;
+      maybeQuiz();
+    }
+  };
+
+  const runGuru=()=>{
+    speakLine(guruFull,"guru",0.94,finishSpeech,!listen);
+  };
+
+  if(!listen&&dur>0){
+    timers.push(setTimeout(()=>{revealDone=true;maybeQuiz()},dur));
   }
-  timers.push(setTimeout(()=>{revealDone=true;maybeQuiz()},dur));
-  say(text,()=>{spokenDone=true;maybeQuiz()},true);
+
+  if(s.shishyaQ){
+    speakLine(s.shishyaQ,"shishya",1.22,runGuru,false);
+  }else{
+    runGuru();
+  }
 }
 function maybeQuiz(){if(playing&&spokenDone&&revealDone)showQuiz()}
 
 function renderQuizBlock(q,slideIdx,container){
   const wrap=document.createElement("div");wrap.style.marginBottom="16px";
-  const bTitle=document.createElement("b");bTitle.textContent=(mode==="movie"?`Slide ${slideIdx+1}: `:t("cp"))+q.q;
+  const bTitle=document.createElement("b");bTitle.textContent=(mode==="movie"?`Scene ${slideIdx+1}: `:t("cp"))+q.q;
   const box=document.createElement("div");
   const whyP=document.createElement("p");whyP.className="sub";
   q.options.forEach((o,k)=>{
@@ -702,7 +1083,7 @@ function renderQuizBlock(q,slideIdx,container){
     b.onclick=()=>{
       if(answered[slideIdx]!==undefined)return;
       answered[slideIdx]=k;
-      if(k===q.answer)score++;
+      if(k===q.answer){score++;playCue("chime")}else{playCue("wrong")}
       [...box.children].forEach((c,j)=>{if(j===q.answer)c.classList.add("ok");else if(j===k)c.classList.add("bad")});
       whyP.textContent=t(k===q.answer?"ok":"no")+(q.why||"");
       updateEndScore();
@@ -719,8 +1100,8 @@ function renderQuizBlock(q,slideIdx,container){
 }
 
 function showQuiz(){
-  playing=false;$("play").textContent=t("replay2");
-  document.querySelectorAll("#flow .node, #flow .arrow, #pts li").forEach(e=>e.classList.add("on"));
+  playing=false;stopTanpura();$("play").textContent=t("replay2");
+  document.querySelectorAll("#stage .anim-el").forEach(e=>e.classList.add("on"));
   const q=scenes[cur].quiz;
   $("quiz").classList.remove("hide");
   $("qq").textContent=t("cp")+q.q;
@@ -730,7 +1111,8 @@ function showQuiz(){
     const b=document.createElement("button");b.type="button";b.className="opt";b.textContent=o;
     b.onclick=()=>{
       if(answered[cur]!==undefined)return;
-      answered[cur]=k;if(k===q.answer)score++;
+      answered[cur]=k;
+      if(k===q.answer){score++;playCue("chime")}else{playCue("wrong")}
       [...box.children].forEach((c,j)=>{if(j===q.answer)c.classList.add("ok");else if(j===k)c.classList.add("bad")});
       $("qw").textContent=t(k===q.answer?"ok":"no")+(q.why||"");
     };
@@ -745,7 +1127,7 @@ function showQuiz(){
 
 function updateEndScore(){
   const nq=Object.keys(answered).length;
-  $("score").textContent=nq?score+" / "+scenes.length:"🎉 Done!";
+  $("score").textContent=nq?score+" / "+scenes.length:"🪔 Purnam!";
   $("sc2").textContent=nq?t("scsub"):t("donesub");
   const missed=scenes.filter((s,idx)=>answered[idx]!==undefined&&answered[idx]!==s.quiz.answer);
   $("reviewMissed").classList.toggle("hide",missed.length===0);
@@ -753,9 +1135,10 @@ function updateEndScore(){
 
 function finish(){
   clear();playing=false;
+  playCue("chime");
   const fBox=$("finalQuizBox");fBox.textContent="";
   if(mode==="movie"){
-    const h=document.createElement("h3");h.textContent="🎬 Final Movie Quiz";fBox.appendChild(h);
+    const h=document.createElement("h3");h.textContent="🪔 Gurukul Final Quiz";fBox.appendChild(h);
     scenes.forEach((s,idx)=>{if(s.quiz)renderQuizBlock(s.quiz,idx,fBox)});
   }
   updateEndScore();
@@ -766,17 +1149,21 @@ $("play").onclick=()=>{
   if(playing){clear();playing=false;$("play").textContent=t("play");return}
   load(cur);play();
 };
-$("next").onclick=()=>{if(cur>=scenes.length-1){finish();return}const w=playing;load(cur+1);if(w)play()};
-$("prev").onclick=()=>{if(cur>0){const w=playing;load(cur-1);if(w)play()}};
+$("next").onclick=()=>{if(cur>=scenes.length-1){finish();return}const w=playing;playCue("tabla");load(cur+1);if(w)play()};
+$("prev").onclick=()=>{if(cur>0){const w=playing;playCue("tabla");load(cur-1);if(w)play()}};
 $("mute").onclick=()=>{
   muted=!muted;$("mute").textContent=muted?"🔇":"🔊";
-  if(muted&&playing){
+  if(muted){
     stopSpeech();
-    if(mode==="listen"||mode==="movie"){
-      const s=scenes[cur];
-      const text=mode==="listen"?(s.title+". "+(s.narration||"")+" Key points. "+(s.points||[]).join(". ")+"."):(s.narration||"");
-      say(text,()=>{if(!playing)return;if(cur>=scenes.length-1)finish();else{load(cur+1);play()}},mode!=="listen");
-    }else{spokenDone=true;maybeQuiz()}
+    if(playing){
+      if(mode==="listen"||mode==="movie"){
+        const s=scenes[cur];
+        const text=mode==="listen"?(s.title+". "+(s.narration||"")+" Key points. "+(s.points||[]).join(". ")+"."):(s.narration||"");
+        speakLine(text,"guru",0.94,()=>{if(!playing)return;if(cur>=scenes.length-1)finish();else{load(cur+1);play()}},mode!=="listen");
+      }else{spokenDone=true;maybeQuiz()}
+    }
+  }else if(playing){
+    startTanpura();
   }
 };
 $("speed").onclick=()=>{
@@ -809,8 +1196,8 @@ function downloadBlob(filename,content,mime){
   a.download=filename;a.click();
 }
 $("expNotes").onclick=()=>{
-  const md="# "+document.title+"\n\n"+scenes.map((s,i)=>`## ${i+1}. ${s.title}\n${(s.points||[]).map(p=>"- "+p).join("\n")}\n\n> ${s.narration||""}`).join("\n\n");
-  downloadBlob("LTM-Study-Notes.md",md,"text/markdown;charset=utf-8");
+  const md="# "+document.title+"\n\n"+scenes.map((s,i)=>`## Scene ${i+1}: ${s.title}\n${s.shishyaQ?`**${t("shishya")}:** ${s.shishyaQ}\n\n`:""}${(s.points||[]).map(p=>"- "+p).join("\n")}\n\n> **${t("guru")}:** ${s.narration||""}`).join("\n\n");
+  downloadBlob("Gurukul-Study-Notes.md",md,"text/markdown;charset=utf-8");
 };
 $("expCsv").onclick=()=>{
   const esc=v=>'"'+String(v||"").replace(/"/g,'""')+'"';
@@ -819,13 +1206,13 @@ $("expCsv").onclick=()=>{
     if(s.quiz&&s.quiz.options)rows.push([s.quiz.q,s.quiz.options[s.quiz.answer]+" — "+(s.quiz.why||"")]);
     rows.push([s.title,(s.points||[]).join("; ")]);
   });
-  downloadBlob("LTM-Flashcards.csv",rows.map(r=>r.map(esc).join(",")).join("\n"),"text/csv;charset=utf-8");
+  downloadBlob("Gurukul-Flashcards.csv",rows.map(r=>r.map(esc).join(",")).join("\n"),"text/csv;charset=utf-8");
 };
 
 $("newn").onclick=()=>{
   clear();texts=[];imgs=[];fileNames=[];scenes=[];allScenes=[];answered={};score=0;
   updateFileUI();$("notes").value="";$("err").textContent="";
-  document.title="LTM · LearnThroughMovies";show("setup");
+  document.title="Gurukul LTM";show("setup");
 };
 
 document.querySelectorAll(".offbtn").forEach(b=>b.onclick=async()=>{
@@ -836,15 +1223,15 @@ document.querySelectorAll(".offbtn").forEach(b=>b.onclick=async()=>{
   try{
     if(typeof claude!=="undefined"){
       const d=await claude.use("downloads");
-      if(d){await d.save({filename:"LTM-"+nm+".html",data});msgs.forEach(m=>m.textContent=t("offok"));return}
+      if(d){await d.save({filename:"Gurukul-"+nm+".html",data});msgs.forEach(m=>m.textContent=t("offok"));return}
     }
-    downloadBlob("LTM-"+nm+".html",data,"text/html;charset=utf-8");
+    downloadBlob("Gurukul-"+nm+".html",data,"text/html;charset=utf-8");
     msgs.forEach(m=>m.textContent=t("offok"));
   }catch(e){msgs.forEach(m=>m.textContent=t("offno"))}
 });
 
 if(OFFLINE){
-  allScenes=scenes=OFFLINE.scenes;L=CL=OFFLINE.lang||"en";document.title=OFFLINE.title||"LTM";applyLang();
+  allScenes=scenes=OFFLINE.scenes;L=CL=OFFLINE.lang||"en";document.title=OFFLINE.title||"Gurukul LTM";applyLang();
   ["inst","newn","libBtn","setBtn"].forEach(i=>$(i).classList.add("hide"));
   document.querySelectorAll(".offbtn").forEach(b=>b.classList.add("hide"));start();
 }
