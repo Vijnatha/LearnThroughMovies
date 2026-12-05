@@ -30,11 +30,16 @@ To make learning simple, interactive, and enjoyable by transforming traditional 
 
 🛠️ Technologies Used
 
-Add the programming languages, frameworks, and tools used to build this project.
+- HTML5 – Website structure
+- CSS3 – Styling and animations
+- JavaScript – Interactive features and functionality
+- Web Speech API – Voice narration and speech recognition
+- IndexedDB / LocalStorage – Offline lesson storage
+- GitHub Pages – Website hosting
 
 📱 Live Demo
 
-Add your GitHub Pages website link here.
+https://vijnatha.github.io/LearnThroughMovies/
 
 👩‍💻 Developer
 
