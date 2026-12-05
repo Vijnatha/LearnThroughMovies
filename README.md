@@ -46,9 +46,6 @@ https://vijnatha.github.io/LearnThroughMovies/
 Vijnatha
 
 📄 License
-
-Add your chosen project license here.
-
----
+MIT LICENSE 
 
 LTM – Learn Better. Learn Visually. Learn Through Movies! 🎬
